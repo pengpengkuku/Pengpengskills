@@ -1,4 +1,4 @@
 interface:
   display_name: "Elephant & Goldfish · 大象與金魚"
-  short_description: "Bold exploration, independent scouts, evolving baselines"
+  short_description: "Bold exploration, evolving baselines, and Shift Left reviews"
   default_prompt: "Use $elephant-goldfish to improve this baseline through diverse exploration cards, independent scouts, verified selection, and further rounds where worthwhile."

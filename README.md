@@ -29,10 +29,11 @@ flowchart TD
     decide -->|Finish| result["Deliver the best verified result"]
 ```
 
-Two modes serve different user requests.
+The workflow adapts to the work underway.
 
 - **Baseline evolution:** scout distinct routes, compare results, develop a stronger baseline, and repeat while further exploration is worthwhile and authorized.
 - **Independent review:** ask for first impressions, specialist critiques, or both, then verify the findings and conclude the review.
+- **[Shift Left Goldfish](skills/elephant-goldfish/references/shift-left.md):** independently check whether a consequential proposed route serves the user's goal before investing in it. While this skill is active, the check can happen in the first exchange and a configurable conversation checkpoint catches possible drift that survives the early check. It can confirm an aligned route or identify a detour even when both participants agree. A user can also request it directly.
 
 Independent exploration requires a host that can start fresh agent contexts. On a host without that capability, the skill labels direct review and experiments as single-agent evidence.
 

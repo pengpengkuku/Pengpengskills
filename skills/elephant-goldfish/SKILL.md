@@ -1,7 +1,7 @@
 ---
 name: elephant-goldfish
 description: >-
-  Evolve a verified baseline through independent Goldfish scouts, bold exploration cards, and an Elephant that tests, selects and restructures the best contributions. Also supports blind first impressions and specialist decision review. Use when asked for Elephant & Goldfish, exploration cards, independent exploration rounds, 大象與金魚, 大象和金魚, 大象和金鱼, 派金魚, 派金鱼, 金鱼模式, 探索抽卡, 直覺金魚 or 專業金魚. This workflow serves deliberate exploration or independent review.
+  Evolve a verified baseline through independent Goldfish scouts, bold exploration cards, and an Elephant that tests, selects and restructures the best contributions. Supports blind first impressions, specialist decision review, and Shift Left Goldfish to check goal-to-route alignment before consequential decisions or during prolonged discussions. Use when asked for Elephant & Goldfish, exploration cards, independent exploration rounds, Shift Left Goldfish, 大象與金魚, 大象和金魚, 大象和金鱼, 派金魚, 派金鱼, 金鱼模式, 探索抽卡, 直覺金魚, 專業金魚 or 向左看. This workflow serves deliberate exploration or independent review.
 license: LicenseRef-MITNC-1.0
 ---
 
@@ -15,8 +15,17 @@ Goldfish are scouts. Each starts with a fresh context, explores a distinct route
 
 - **Evolve a baseline:** the user asks to improve a solution, deliverable, architecture, or workflow. Run the exploration loop within the authorized scope and update the working baseline when evidence justifies it.
 - **Review:** the user asks for an independent first impression, specialist critique, or assessment of a lead agent's decision. Follow [review modes](references/review.md), including the distinction between naive and specialist Goldfish. A review-only request ends with findings and the Elephant's judgment.
+- **Shift Left:** when asked for an upstream check of the current discussion, send a fresh [Shift Left Goldfish](references/shift-left.md) to reconstruct the goal and examine whether the current route still serves it.
 
 Use the requested number of Goldfish, rounds, budget, and scope. Resolve consequential user-owned choices and any new authorization needed for an action. Use the user's language for requests and reports.
+
+## Shift Left checkpoints
+
+During a goal-directed task using this skill, move independent goal and route validation upstream. Send a fresh Shift Left Goldfish at the earliest point where proceeding under a shared assumption or an unverified connection to the user outcome could create meaningful rework. In particular, check before committing to a consequential approach, expanding scope or pursuing a substantial subproblem whose necessity has yet to be established. Trigger in the same turn when that condition arises, even if both participants agree. Also check when new evidence undermines the premise or repeated attempts and discussions have stopped resolving the decision.
+
+Use a round or active-work-time checkpoint as a secondary safeguard for prolonged discussions where that signal might be missed. If no other interval is chosen, use three completed exchanges on the same still-unfulfilled outcome. Send a fresh Shift Left Goldfish when the backstop is reached unless the goal has been delivered or the request limits delegation. An earlier qualifying decision triggers the check without waiting for that interval. Agreement on subdecisions does not reset the backstop. Restart it after a Shift Left check, an expressly changed goal, or verified delivery of the outcome. Use reliable active-work time when available. Honor explicitly bounded requests, such as returning a single blind reader's first reply, and any limits on delegation.
+
+Follow the [Shift Left procedure](references/shift-left.md). An existing independent Goldfish assessment of the same goal-to-route question can satisfy the checkpoint. Verify the findings and act on the resulting decision within the current authorization. Resume the work from the confirmed goal. If the same evidence has already been checked and the discussion is still stalled, use the finding to change the route. Commission another independent check when the subsequent exchanges or a new observation could change that judgment.
 
 ## Give each Goldfish a fresh context
 
