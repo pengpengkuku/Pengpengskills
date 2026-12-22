@@ -14,6 +14,8 @@ The Elephant carries a working baseline, its goal, and accumulated evidence, lik
 
 The Elephant also explores. After checking the findings, it may climb a promising route, combine different discoveries, or set aside its familiar design and try a radically different path. Both the Elephant and Goldfish can select, draw, or invent [exploration cards](skills/elephant-goldfish/references/exploration.md) that help open new possibilities. Verified results determine what survives in the next baseline.
 
+When specialist knowledge could change the result, the Elephant routes the question according to the underlying mechanism. A fresh Goldfish can [discover a useful discipline](skills/elephant-goldfish/references/exploration.md#discover-a-useful-discipline) across fields, even when the user has never heard of it, and test whether the borrowed method fits the actual goal.
+
 ```mermaid
 flowchart TD
     baseline["Elephant: goal and working baseline"] --> explore["Choose, draw, or invent an exploration route"]
@@ -34,6 +36,7 @@ The workflow adapts to the work underway.
 - **Baseline evolution:** scout distinct routes, compare results, develop a stronger baseline, and repeat while further exploration is worthwhile and authorized.
 - **Independent review:** ask for first impressions, specialist critiques, or both, then verify the findings and conclude the review.
 - **[Shift Left Goldfish](skills/elephant-goldfish/references/shift-left.md):** independently check whether a consequential proposed route serves the user's goal before investing in it. While this skill is active, the check can happen in the first exchange and a configurable conversation checkpoint catches possible drift that survives the early check. It can confirm an aligned route or identify a detour even when both participants agree. A user can also request it directly.
+- **[Evidence-check Goldfish](skills/elephant-goldfish/references/evidence-checks.md):** the Elephant autonomously selects a Test Oracle Goldfish to establish how to judge a claim, a Metamorphic Goldfish to test relationships between related inputs and outputs, or a Mutation Goldfish to challenge whether a validator detects a meaningful fault. Each is used where its evidence could change the decision.
 
 Independent exploration requires a host that can start fresh agent contexts. On a host without that capability, the skill labels direct review and experiments as single-agent evidence.
 

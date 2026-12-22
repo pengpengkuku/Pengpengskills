@@ -26,6 +26,16 @@ For a second, independent dimension, select a useful lens such as one of these:
 
 Combine an ambition card and a lens when they lead to a worthwhile experiment. Optionally add independent emphasis on simplification or on explaining the proposed mechanism and its expected effect. The AlphaEvolve sampler uses a 20% simplification modifier and a 50% explanation modifier as illustrative choices. Use such emphasis when it helps the task. Every consequential claim still needs appropriate evidence.
 
+## Discover a useful discipline
+
+When progress depends on expertise outside the current routes, the Elephant can assign a fresh Goldfish to investigate a relevant broad field. If the field itself is uncertain, use the Borrow lens for open cross-disciplinary discovery and avoid seeding the assignment with the Elephant's preferred explanation.
+
+> Read the original user outcome, constraints and relevant evidence. Identify the underlying mechanism that makes this difficult. Which disciplines or other kinds of systems have faced a structurally similar problem? Propose a transferable method, explain the correspondence and where it might break, and state the smallest experiment or source check that would demonstrate its usefulness here. Explore within the authorized research scope.
+
+The useful result may be an established technique from an unexpected discipline, a new combination of methods, or evidence that a tempting analogy fails. The Elephant determines whether it can test the method directly or whether a specialist in the newly discovered field can add decision-changing evidence. Keep the original success conditions when comparing a borrowed method with the baseline.
+
+**Synthetic example.** At a fictional event, 60 attendees arrive within ten minutes and two volunteers each process about one attendee per minute. A fresh cross-disciplinary scout identified queueing theory and operations research as relevant fields. The nominal capacity during the initial ten minutes is 20 check-ins, leaving about 40 attendees outstanding. In an independently checked synthetic two-server simulation, six arrivals at each minute mark for ten minutes yielded an average queue wait of ten minutes. Five-person arrival windows every three minutes reduced the simulated average wait to 0.8 minutes without adding volunteers, while extending the final completion from minute 30 to minute 36. This identifies the opportunity and its tradeoff. A real trial would need actual arrival patterns, measured service times and the feasibility of staggered arrival windows.
+
 ## Let useful discoveries become new cards
 
 The seed cards are deliberately open to extension. A Goldfish or the Elephant can discover a better route, define the new method in a way another scout can use, and show what happened when it was tried. Describe the trigger, the method, the observed result, and the conditions under which it may fail. Reapply it to a different or contrary case when that can establish whether the finding generalizes.
