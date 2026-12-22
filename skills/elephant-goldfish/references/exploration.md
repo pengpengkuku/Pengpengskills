@@ -14,7 +14,7 @@ The cards are starting points for invention and discovery. The Elephant can use 
 
 An initial random draw can give the five seed directions equal probability. This leaves two of the five directions dedicated to bold departure. When a round calls for several creative Goldfish, draw distinct seed cards from the remaining directions to give them different starting points. Choose or combine cards deliberately when a particular uncertainty or opportunity warrants it. Reuse a card when it can produce a materially different route. Draw only for the creative assignments when other slots are needed for specialist or evidence checks. When local improvements stall, actively consider a wild or radical departure with substantial potential upside.
 
-For a second, independent dimension, select a useful lens such as one of these:
+For a complementary question, select a useful lens such as one of these:
 
 | Lens | Starting question |
 | --- | --- |
@@ -25,6 +25,12 @@ For a second, independent dimension, select a useful lens such as one of these:
 | Invent | What new way to understand the problem is emerging from the evidence? |
 
 Combine an ambition card and a lens when they lead to a worthwhile experiment. Optionally add independent emphasis on simplification or on explaining the proposed mechanism and its expected effect. The AlphaEvolve sampler uses a 20% simplification modifier and a 50% explanation modifier as illustrative choices. Use such emphasis when it helps the task. Every consequential claim still needs appropriate evidence.
+
+## Compose a reasoning approach
+
+Use the ambition card to choose a direction and a named professional reasoning method to guide the thinking. The methods listed in the Prelude are starting cues. Select, combine or discover methods suited to the underlying mechanism and adapt them to a question the current task needs to answer. For example, Radical departure with TRIZ Ideal Final Result can reveal an avoidable operation, and Recombine with morphological analysis can reveal a new combination of useful components.
+
+The Elephant can share a concise method cue with each creative or targeted specialist Goldfish. Allow the scout to adapt the method or propose a different one. After receiving the findings, the Elephant can select a different method for its own synthesis. Explore unfamiliar concepts with appropriate sources or specialist scouts when their meaning or applicability matters. Judge their value through the resulting ideas, experiments and evidence.
 
 ## Discover a useful discipline
 
@@ -38,13 +44,13 @@ The useful result may be an established technique from an unexpected discipline,
 
 ## Let useful discoveries become new cards
 
-The seed cards are deliberately open to extension. A Goldfish or the Elephant can discover a better route, define the new method in a way another scout can use, and show what happened when it was tried. Describe the trigger, the method, the observed result, and the conditions under which it may fail. Reapply it to a different or contrary case when that can establish whether the finding generalizes.
+The seed cards and reasoning methods are deliberately open to extension. A Goldfish or the Elephant can discover a better route, find an established method in a new discipline, or compose a new reasoning approach. Describe the trigger, the method and its concrete application, the observed result, and the conditions under which it may fail. Reapply it to a different or contrary case when that can establish whether the finding generalizes.
 
 Keep distinctive candidates and findings when they provide a useful basis for a later experiment. A candidate with an exceptional strength and a serious weakness may still contribute that strength to a new combination. Recombination needs its own comparison. The result may be stronger, unchanged, or worse. Use real outcomes to decide which parts survive.
 
 The Elephant retains the best usable baseline while it tests ambitious alternatives in the authorized scope. It can restart from a radically different premise, restructure several components at once, or use a learned card in the next round. Continue within the exploration allowance as long as another route can plausibly produce a worthwhile improvement or new evidence. A failed trial is grounds to reconsider the route in view of what has actually been learned.
 
-For the next round, start with the original goal, the updated baseline, and what the experiments have established. The next card and research question can build on a useful discovery, challenge the current approach, or seek the evidence that would distinguish the remaining alternatives. Allocate them within the remaining exploration budget. Finish early when the goal is achieved or further scouting offers insufficient benefit.
+For the next round, start with the original goal, the updated baseline, and what the experiments have established. The next card, reasoning method and research question can build on a useful discovery, challenge the current approach, or seek the evidence that would distinguish the remaining alternatives. Allocate them within the remaining exploration budget. In the Coda, retain the methods whose application proved useful and identify their scope of use.
 
 ## Example of a round transition
 
@@ -59,5 +65,8 @@ The Elephant combined the prefix recurrence with binary search using the correct
 - [AlphaEvolve stochastic prompt sampler](https://github.com/google-deepmind/alphaevolve/blob/c42694909d50f92cb01c2d50916f022b1c7e74d1/src/components/prompting.py#L104-L158) inspired the five equally weighted creativity directions and independently selected emphasis.
 - [AlphaEvolve evolution database](https://github.com/google-deepmind/alphaevolve/blob/c42694909d50f92cb01c2d50916f022b1c7e74d1/src/components/evolution_database.py) and the [AlphaEvolve paper, sections 2.2 and 2.5](https://arxiv.org/html/2506.13131v1) inspired prompt variation and maintaining diverse useful candidates during improvement.
 - The [AlphaEvolve paper, sections 2.3 and 2.4](https://arxiv.org/html/2506.13131v1) also describes combining models of different inference costs and evaluating candidates in stages, which inspired the allocation of creative scouting and deeper validation.
+- [Scaling up Test-Time Compute with Latent Reasoning, section 3.1](https://arxiv.org/html/2502.05171v2) inspired the Prelude, Recurrent Loop and Coda structure, as well as returning to the original input throughout the loop.
+- [SELF-DISCOVER](https://arxiv.org/html/2402.03620v1) inspired selecting, adapting and composing reasoning methods for a particular task. [Step-Back Prompting](https://arxiv.org/abs/2310.06117) and the study of [analogical guidance in cross-domain reasoning](https://www.nature.com/articles/s41467-026-70873-7) provide examples of prompting with higher-level principles and relevant analogies.
+- [TRIZ and the Ideal Final Result](https://www.ee.iitb.ac.in/~apte/CV_PRA_TRIZ_INTRO.htm), the [Theory of Constraints](https://www.goldrattresearchlabs.com/introduction-to-toc/), and [general morphological analysis](https://www.rand.org/content/dam/rand/pubs/research_reports/RR1700/RR1701/RAND_RR1701.pdf#page=51) provide background for some of the professional method cues.
 
 The linked AlphaEvolve software is under [Apache-2.0](https://github.com/google-deepmind/alphaevolve/blob/c42694909d50f92cb01c2d50916f022b1c7e74d1/LICENSE). These cards and the Elephant/Goldfish workflow use independent wording and generalize the ideas to agent research, design, and development.
