@@ -6,34 +6,38 @@ Reusable Agent Skills for independent thinking, sound decisions, and verifiable 
 
 | Skill | What it helps you do |
 | --- | --- |
-| [Elephant & Goldfish · 大象与金鱼](skills/elephant-goldfish/SKILL.md) | Evolve a working baseline through bold exploration, independent scouts, evidence, and selection. Also supports independent first impressions and specialist review. |
+| [Elephant & Goldfish · 大象与金鱼](skills/elephant-goldfish/SKILL.md) | Evolve a working baseline through creative scouts, evidence, and Elephant-led recombination, with three Goldfish per round and up to three rounds by default. Also supports independent first impressions and specialist review. |
 
 ## Elephant & Goldfish
 
 The Elephant carries a working baseline, its goal, and accumulated evidence, like a mountain with a shape that can change. Each Goldfish starts afresh and scouts a different route. It returns findings, experiments, or working alternatives.
 
-The Elephant also explores. After checking the findings, it may climb a promising route, combine different discoveries, or set aside its familiar design and try a radically different path. Both the Elephant and Goldfish can select, draw, or invent [exploration cards](skills/elephant-goldfish/references/exploration.md) that help open new possibilities. Verified results determine what survives in the next baseline.
+Baseline evolution defaults to three fresh Goldfish per round and up to three rounds. Creative scouts can use economical available models to propose distinctive, testable ideas. Both the Elephant and Goldfish can select, draw, or invent [exploration cards](skills/elephant-goldfish/references/exploration.md) that help open new possibilities. Specialist and evidence-check Goldfish use the reasoning capability appropriate to their assignments and share the round's allowance.
+
+The Elephant personally tests the promising findings, develops its own ideas, and may combine discoveries or rebuild from the original goal. Verified results determine what survives in the next baseline. After each round, the Elephant revisits the original goal and the updated evidence, chooses the next routes with the highest potential value, or finishes early when the goal is met or no worthwhile route remains.
 
 When specialist knowledge could change the result, the Elephant routes the question according to the underlying mechanism. A fresh Goldfish can [discover a useful discipline](skills/elephant-goldfish/references/exploration.md#discover-a-useful-discipline) across fields, even when the user has never heard of it, and test whether the borrowed method fits the actual goal.
 
 ```mermaid
 flowchart TD
-    baseline["Elephant: goal and working baseline"] --> explore["Choose, draw, or invent an exploration route"]
+    baseline["Elephant: original goal and verified baseline"] --> explore["Allocate round: cards and evidence gaps"]
     explore --> scoutA["Fresh Goldfish: route A"]
     explore --> scoutB["Fresh Goldfish: route B"]
+    explore --> scoutC["Fresh Goldfish: route C"]
     explore --> own["Elephant: own exploratory experiment"]
     scoutA --> verify["Elephant: verify against the same outcome"]
     scoutB --> verify
+    scoutC --> verify
     own --> verify
     verify --> select["Keep, combine, or replace the baseline"]
-    select --> decide{"Goal reached or no worthwhile route?"}
+    select --> decide{"Goal reached, insufficient benefit, or round limit?"}
     decide -->|Continue exploring| baseline
     decide -->|Finish| result["Deliver the best verified result"]
 ```
 
 The workflow adapts to the work underway.
 
-- **Baseline evolution:** scout distinct routes, compare results, develop a stronger baseline, and repeat while further exploration is worthwhile and authorized.
+- **Baseline evolution:** select distinct routes and cards, verify and reshape the baseline, and use the new evidence to decide whether another of the available rounds is worthwhile. The user can specify a different scout or round allowance.
 - **Independent review:** ask for first impressions, specialist critiques, or both, then verify the findings and conclude the review.
 - **[Shift Left Goldfish](skills/elephant-goldfish/references/shift-left.md):** independently check whether a consequential proposed route serves the user's goal before investing in it. While this skill is active, the check can happen in the first exchange and a configurable conversation checkpoint catches possible drift that survives the early check. It can confirm an aligned route or identify a detour even when both participants agree. A user can also request it directly.
 - **[Evidence-check Goldfish](skills/elephant-goldfish/references/evidence-checks.md):** the Elephant autonomously selects a Test Oracle Goldfish to establish how to judge a claim, a Metamorphic Goldfish to test relationships between related inputs and outputs, or a Mutation Goldfish to challenge whether a validator detects a meaningful fault. Each is used where its evidence could change the decision.
@@ -74,7 +78,9 @@ function baseline(rows, keys) {
 }
 ```
 
-In a forward test, two independent scouts proposed alternatives. The Elephant then compared their implementations and its own candidates and selected a single-pass accumulator for the requested categories. An independent check on 20,000 synthetic rows across 200 categories and 120 queries preserved the output while reducing row visits from 2,400,000 to 20,000. Empty inputs, repeated and missing keys, negative amounts, and unusual string keys were also checked. These are synthetic workload results.
+In a forward test, one round dispatched three fresh Goldfish. Two creative assignments requested low reasoning effort, and a JavaScript semantics specialist requested medium effort. The Elephant compared three candidate implementations on 2,008 synthetic cases and selected a single-pass accumulator limited to the requested categories. On 10,000 rows and 100 requests, it preserved the output while reducing row-category reads from 1,000,000 to 10,000. An independent follow-up reproduced the result and checked another 605 cases. Empty inputs, repeated and missing keys, negative amounts, signed zero, and unusual string keys were included. The goal was met after one round.
+
+A second [forward-test example](skills/elephant-goldfish/references/exploration.md#example-of-a-round-transition) began with two fictional completed rounds and used the final round to verify and improve an appointment-selection algorithm. It shows how creative and evidence-check Goldfish can share the same allowance, and how the Elephant carries forward useful discoveries and tests a recombination before stopping.
 
 ### Try an independent review
 
@@ -84,7 +90,7 @@ The following prompt uses a fictional design proposal.
 >
 > Proposal: If a booking request times out, send it again automatically. Every accepted request creates a new reservation. The goal is to give the customer exactly one reservation.
 
-中文示例：请用 `$elephant-goldfish` 改进这个已有方案。让金鱼从不同方向独立探索，大象核对回来的成果，也可以选择狂想卡亲自走一条完全不同的路。吸收实证有效的优点，需要时重组基线，直到目标达成或没有值得继续探索的路线。
+中文示例：请用 `$elephant-goldfish` 改进这个已有方案。按默认每轮三位金鱼、最多三轮，让金鱼利用探索抽卡提供新的创意。大象亲自验证、组合和重构基线，并根据每轮的实证结果判断下一轮值得探索的方向。目标达成或没有值得继续探索的路线时可以提前结束。
 
 ## Acknowledgements and license
 

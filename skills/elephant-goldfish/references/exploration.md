@@ -12,7 +12,7 @@ The cards are starting points for invention and discovery. The Elephant can use 
 | Original idea | Invent a materially different way to reach the result and identify what evidence would make it worth pursuing. |
 | Expert exploration | What deep domain knowledge, mature implementation, or advanced optimization could change the result? |
 
-An initial random draw can give the five seed directions equal probability. This leaves two of the five directions dedicated to bold departure. Choosing a card intentionally is equally valid. When local improvements stall, actively consider a wild or radical departure with substantial potential upside.
+An initial random draw can give the five seed directions equal probability. This leaves two of the five directions dedicated to bold departure. When a round calls for several creative Goldfish, draw distinct seed cards from the remaining directions to give them different starting points. Choose or combine cards deliberately when a particular uncertainty or opportunity warrants it. Reuse a card when it can produce a materially different route. Draw only for the creative assignments when other slots are needed for specialist or evidence checks. When local improvements stall, actively consider a wild or radical departure with substantial potential upside.
 
 For a second, independent dimension, select a useful lens such as one of these:
 
@@ -42,11 +42,22 @@ The seed cards are deliberately open to extension. A Goldfish or the Elephant ca
 
 Keep distinctive candidates and findings when they provide a useful basis for a later experiment. A candidate with an exceptional strength and a serious weakness may still contribute that strength to a new combination. Recombination needs its own comparison. The result may be stronger, unchanged, or worse. Use real outcomes to decide which parts survive.
 
-The Elephant retains the best usable baseline while it tests ambitious alternatives in the authorized scope. It can restart from a radically different premise, restructure several components at once, or use a learned card in the next round. Continue as long as another route can plausibly produce a worthwhile improvement or new evidence. A failed trial is grounds to reconsider the route in view of what has actually been learned.
+The Elephant retains the best usable baseline while it tests ambitious alternatives in the authorized scope. It can restart from a radically different premise, restructure several components at once, or use a learned card in the next round. Continue within the exploration allowance as long as another route can plausibly produce a worthwhile improvement or new evidence. A failed trial is grounds to reconsider the route in view of what has actually been learned.
+
+For the next round, start with the original goal, the updated baseline, and what the experiments have established. The next card and research question can build on a useful discovery, challenge the current approach, or seek the evidence that would distinguish the remaining alternatives. Allocate them within the remaining exploration budget. Finish early when the goal is achieved or further scouting offers insufficient benefit.
+
+## Example of a round transition
+
+A synthetic forward test asked for the maximum total value of nonoverlapping appointments, permitting adjacent appointments and empty selection, with enough efficiency for 100,000 jobs. The supplied fictional records of two completed rounds left a quadratic prefix dynamic-programming baseline. The second round proposed binary searching preceding end times and compressing event times, but the faster candidates remained unverified.
+
+Three actual fresh Goldfish used the remaining round: a Shift Left Goldfish checked the route against the required result, a Mutation Goldfish investigated the weak existing checks, and a Radical departure scout proposed a start-time sweep with a heap. The Mutation Goldfish exposed a meaningful boundary. Two adjacent jobs with values 2 and 3 must yield 5, while binary search using a strict end-before-start comparison yields 3.
+
+The Elephant combined the prefix recurrence with binary search using the correct inclusive comparison. It independently compared the combination and the heap alternative against brute force on 1,203 small synthetic cases and tested a larger input of 100,000 mutually overlapping jobs with values 1 through 100,000. The selected combination returned the expected maximum of 100,000 in the larger case, and reduced worst-case time complexity to O(n log n). An independent follow-up reproduced the adjacent-job counterexample and checked another 504 small cases against brute force. The Elephant selected the verified combination and ended at the third-round limit. The first two rounds in this example were simulated history.
 
 ## Public method sources
 
 - [AlphaEvolve stochastic prompt sampler](https://github.com/google-deepmind/alphaevolve/blob/c42694909d50f92cb01c2d50916f022b1c7e74d1/src/components/prompting.py#L104-L158) inspired the five equally weighted creativity directions and independently selected emphasis.
 - [AlphaEvolve evolution database](https://github.com/google-deepmind/alphaevolve/blob/c42694909d50f92cb01c2d50916f022b1c7e74d1/src/components/evolution_database.py) and the [AlphaEvolve paper, sections 2.2 and 2.5](https://arxiv.org/html/2506.13131v1) inspired prompt variation and maintaining diverse useful candidates during improvement.
+- The [AlphaEvolve paper, sections 2.3 and 2.4](https://arxiv.org/html/2506.13131v1) also describes combining models of different inference costs and evaluating candidates in stages, which inspired the allocation of creative scouting and deeper validation.
 
 The linked AlphaEvolve software is under [Apache-2.0](https://github.com/google-deepmind/alphaevolve/blob/c42694909d50f92cb01c2d50916f022b1c7e74d1/LICENSE). These cards and the Elephant/Goldfish workflow use independent wording and generalize the ideas to agent research, design, and development.
