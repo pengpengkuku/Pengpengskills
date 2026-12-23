@@ -28,9 +28,18 @@ Combine an ambition card and a lens when they lead to a worthwhile experiment. O
 
 ## Compose a reasoning approach
 
-Use the ambition card to choose a direction and a named professional reasoning method to guide the thinking. The methods listed in the Prelude are starting cues. Select, combine or discover methods suited to the underlying mechanism and adapt them to a question the current task needs to answer. For example, Radical departure with TRIZ Ideal Final Result can reveal an avoidable operation, and Recombine with morphological analysis can reveal a new combination of useful components.
+Choose a card for direction and a method for the question at hand. Borrow, combine or invent methods freely. A cue earns its place when it changes a prediction, a test or a decision.
 
-The Elephant can share a concise method cue with each creative or targeted specialist Goldfish. Allow the scout to adapt the method or propose a different one. After receiving the findings, the Elephant can select a different method for its own synthesis. Explore unfamiliar concepts with appropriate sources or specialist scouts when their meaning or applicability matters. Judge their value through the resulting ideas, experiments and evidence.
+| Perspective | Possible cues |
+| --- | --- |
+| Researcher | Literature review, abduction, competing hypotheses, Bayesian updating, value of information |
+| Mathematician | Formalization, symmetry, invariants, bounds, optimization, limiting cases |
+| Physicist | Thought experiments, dimensional analysis, controlled variation, falsification |
+| Across perspectives | First principles, TRIZ (Ideal Final Result, contradiction analysis), Theory of Constraints, morphological analysis, analogical and counterfactual reasoning |
+
+For instance, combine Radical departure with the Ideal Final Result to ask how the entire operation might disappear, then derive a lower bound on the work that would still be necessary. Share a short cue with a creative or specialist scout if helpful. Preserve blind and Shift Left prompts. Revisit the choice after the findings arrive.
+
+When a prior result guides the search, check the correspondence. A method learned on one task may depend on a unit, input order or constraint that changed. Where it matters, compare it with a fresh start on the same new case. Keep a useful principle even when its original implementation fails.
 
 ## Discover a useful discipline
 

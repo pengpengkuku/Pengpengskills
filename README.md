@@ -6,13 +6,13 @@ Reusable Agent Skills for independent thinking, sound decisions, and verifiable 
 
 | Skill | What it helps you do |
 | --- | --- |
-| [Elephant & Goldfish · 大象与金鱼](skills/elephant-goldfish/SKILL.md) | Evolve a working baseline through creative scouts and Elephant-led reasoning, experiments and recombination, with three Goldfish per round and up to three rounds by default. Also supports independent first impressions and specialist review. |
+| [Elephant & Goldfish · 大象与金鱼](skills/elephant-goldfish/SKILL.md) | Choose the next research question, test competing explanations and improve a baseline with independent scouts. Also supports blind first impressions and specialist review. |
 
 ## Elephant & Goldfish
 
-The Elephant carries a working baseline, its goal, and accumulated evidence, like a mountain with a shape that can change. Each Goldfish starts afresh and scouts a different route. It returns findings, experiments, or working alternatives.
+The Elephant leads the investigation. It keeps the original outcome, the best available explanation or solution, and a growing body of evidence in view. Each Goldfish starts afresh and brings back an idea, an experiment or a finding.
 
-Baseline evolution follows a Prelude, a Recurrent Loop, and a Coda. The Prelude establishes the original goal, current baseline and initial reasoning approach. The Recurrent Loop defaults to three fresh Goldfish per round and up to three rounds. Creative scouts can use economical available models to propose distinctive, testable ideas. The Coda verifies and delivers the result and retains useful discoveries.
+In the Prelude, the Elephant asks which observation could change a decision and checks whether prior knowledge applies. Each pass through the Recurrent Loop starts from the original goal and the latest evidence. By default, up to three rounds of three Goldfish explore promising questions. The Elephant can use fewer scouts or stop early. The Coda checks the actual outcome and records where the conclusion holds or breaks down.
 
 Both the Elephant and Goldfish can select, draw or invent [exploration cards](skills/elephant-goldfish/references/exploration.md) and [professional reasoning methods](skills/elephant-goldfish/references/exploration.md#compose-a-reasoning-approach). Method names such as TRIZ, Theory of Constraints and analogical reasoning are compact prompts to apply to the task. The Elephant can give a useful method cue to a scout and can combine or change its own methods after reviewing the findings. Specialist and evidence-check Goldfish use the capability appropriate to their assignments and share the round's allowance.
 
@@ -22,13 +22,13 @@ When specialist knowledge could change the result, the Elephant routes the quest
 
 ```mermaid
 flowchart TD
-    prelude["Prelude: original goal, baseline, initial methods"] --> baseline["Recurrent Loop: revisit original goal and verified state"]
-    baseline --> explore["Allocate round: cards, methods, and evidence gaps"]
+    prelude["Prelude · Goal, baseline and relevant prior knowledge"] --> baseline["Recurrent Loop · Which question could change the decision?"]
+    baseline --> explore["Choose routes and tests that distinguish explanations"]
     explore --> scoutA["Fresh Goldfish: route A"]
     explore --> scoutB["Fresh Goldfish: route B"]
     explore --> scoutC["Fresh Goldfish: route C"]
     explore --> own["Elephant: own exploratory experiment"]
-    scoutA --> reason["Elephant: choose methods and develop a candidate"]
+    scoutA --> reason["Elephant evaluates explanations and alternatives"]
     scoutB --> reason
     scoutC --> reason
     reason --> verify["Elephant: verify against the same outcome"]
@@ -39,10 +39,11 @@ flowchart TD
     decide -->|Finish| result["Coda: verify and deliver, retain useful methods"]
 ```
 
-The workflow adapts to the work underway.
+The skill works independently. Where an engineering workflow such as pstack is already in use, [share the investigation](skills/elephant-goldfish/SKILL.md#working-with-another-workflow). The Elephant selects the research question. Existing benchmarks, reviews and project checks can supply the evidence.
 
+- **Research:** ask the Elephant to investigate an outcome. It chooses the next question, tests what would change the answer and states the remaining uncertainty. A research request alone leaves the user's system unchanged.
 - **Baseline evolution:** establish the goal and reasoning approach in the Prelude, adapt cards and methods through the Recurrent Loop, and verify the final result in the Coda. The user can specify a different scout or round allowance.
-- **Independent review:** ask for first impressions, specialist critiques, or both, then verify the findings and conclude the review.
+- **Independent review:** ask for first impressions, specialist critiques, or both. You can request just the blind first reply.
 - **[Shift Left Goldfish](skills/elephant-goldfish/references/shift-left.md):** independently check whether a consequential proposed route serves the user's goal before investing in it. While this skill is active, the check can happen in the first exchange and a configurable conversation checkpoint catches possible drift that survives the early check. It can confirm an aligned route or identify a detour even when both participants agree. A user can also request it directly.
 - **[Evidence-check Goldfish](skills/elephant-goldfish/references/evidence-checks.md):** the Elephant autonomously selects a Test Oracle Goldfish to establish how to judge a claim, a Metamorphic Goldfish to test relationships between related inputs and outputs, or a Mutation Goldfish to challenge whether a validator detects a meaningful fault. Each is used where its evidence could change the decision.
 
@@ -66,6 +67,25 @@ codex plugin add pengpengskills@pengpengskills
 ```
 
 Select `$pengpengskills:elephant-goldfish` in Codex when using the plugin-installed version.
+
+### Try a research decision
+
+> Use $elephant-goldfish to help a fictional art school decide whether to switch every class to a new palette tool tomorrow. We want more beginners and experienced students to finish an acceptable painting in class. We cut loading time by four seconds. Students chose their tools last week. With the old tool, 24 of 40 beginners and 9 of 10 experienced students succeeded. With the new tool, 5 of 10 beginners and 32 of 40 experienced students succeeded. Tomorrow the two experience groups will be equally large. Give a recommendation only.
+
+In a one-round trial, two fresh Goldfish examined the goal and the comparison. The Elephant recomputed the results. The new tool led 74% to 66% overall, yet trailed by ten percentage points in each group. Giving the groups equal weight yielded 65% for the new tool and 75% for the old one. Students chose their tools, so the difference alone cannot establish causation. The Elephant deferred a universal switch and proposed randomized comparisons within each experience group. That test would address the classroom outcome directly.
+
+### Try an adaptive experiment
+
+> A fictional craft press uses energy in proportion to heating time. Both paper and cloth must hold with one shared setting. The choices are 10 or 20 seconds and clamp level 1 or 2. A note claims longer heating always helps. Paper failed at (10, 1) and cloth passed at (20, 2). The machine is deterministic. Find a minimum-energy setting that works for both. Use $elephant-goldfish without delegation. You can request up to four individual trials, one at a time.
+
+<details>
+<summary>Experimenter's instructions and observed run</summary>
+
+To replay, give the investigator only the prompt above. Return one result per requested setting. The hidden synthetic rule accepts paper exactly at clamp level 2 and cloth exactly at 20 seconds. Other probe orders can reach the same justified conclusion.
+
+In a single-agent trial with four probes available, the Elephant tried paper at (10, 2). It held. The next question was whether cloth would hold at that same setting. It failed, ruling out the last 10-second option. The Elephant then tested paper at (20, 2) instead of assuming a longer cycle would work. It held, establishing a minimum-energy shared setting. The remaining probe could not improve that decision.
+
+</details>
 
 ### Try a baseline improvement
 
@@ -102,7 +122,7 @@ The following prompt uses a fictional design proposal.
 >
 > Proposal: If a booking request times out, send it again automatically. Every accepted request creates a new reservation. The goal is to give the customer exactly one reservation.
 
-中文示例：请用 `$elephant-goldfish` 改进这个已有方案。前奏明确目标和初始思考方法，循环按默认每轮三位金鱼、最多三轮，通过探索抽卡和专业方法寻找突破。大象亲自验证、组合和重构基线，按实证动态选择思考方法和下一轮方向。尾声核对最终结果并保留有效的方法。目标达成或没有值得继续探索的路线时可以提前结束。
+中文示例　请用 `$elephant-goldfish` 研究这个问题。根据已有证据自己选择下一个值得研究的问题，找出什么观察会改变判断。如果获准改进方案，就让金鱼探索不同方向，由大象亲自验证、组合和调整基线。
 
 ## Acknowledgements and license
 

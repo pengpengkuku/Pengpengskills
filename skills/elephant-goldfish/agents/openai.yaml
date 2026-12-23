@@ -1,4 +1,4 @@
 interface:
   display_name: "Elephant & Goldfish · 大象與金魚"
-  short_description: "Bold exploration, evidence checks, and evolving baselines"
-  default_prompt: "Use $elephant-goldfish to evolve this baseline through a prelude, recurring exploration with creative cards and professional reasoning methods, and a verified coda."
+  short_description: "Choose the next research question and test what matters"
+  default_prompt: "Use $elephant-goldfish to investigate my goal, choose the next worthwhile question and test what would change the decision."

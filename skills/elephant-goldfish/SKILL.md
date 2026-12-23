@@ -1,20 +1,23 @@
 ---
 name: elephant-goldfish
 description: >-
-  Evolve a verified baseline through a prelude, recurrent rounds and a coda, using economical creative Goldfish, exploration cards, and professional reasoning methods that the Elephant selects, combines and applies. Supports cross-disciplinary exploration, blind first impressions, specialist review, Shift Left Goldfish, and Test Oracle, Metamorphic, and Mutation Goldfish. Use when asked for Elephant & Goldfish, exploration cards, independent exploration rounds, named Goldfish reviews, 大象與金魚, 大象和金魚, 大象和金鱼, 派金魚, 派金鱼, 金鱼模式, 探索抽卡, 直覺金魚, 專業金魚 or 向左看. This workflow serves deliberate exploration or independent review.
+  Lead deliberate research or improve a baseline with independent scouts. The Elephant chooses the next question, tests competing explanations, and recombines verified findings. Also supports blind first impressions, specialist critique, Shift Left, Test Oracle, Metamorphic and Mutation reviews. Use for Elephant & Goldfish, Goldfish research, exploration cards, independent exploration rounds, named Goldfish reviews, 大象與金魚, 大象和金魚, 大象和金鱼, 派金魚, 派出金魚, 派金鱼, 金魚爬山, 金鱼爬山, 金鱼模式, 探索抽卡, 直覺金魚, 專業金魚 or 向左看.
 license: LicenseRef-MITNC-1.0
+metadata:
+  version: "0.6.0"
 ---
 
 # Elephant & Goldfish · 大象與金魚
 
-The Elephant is the accumulated mountain: the current working baseline, user goal, evidence, and lessons across rounds. It can climb along a promising path, abandon its own current design for a bold experiment, or restructure the mountain by combining what it has learned.
+The Elephant leads the research. It keeps the original goal in view as the mountain of evidence grows. Its baseline can be a working solution or the best explanation so far. The Elephant decides which unknown matters next, tests its own assumptions and can reshape the entire baseline.
 
 Goldfish are scouts. Each starts with a fresh context and brings back a distinctive idea, a working alternative, or evidence that helps decide which route to take. Creative Goldfish seek inventive, testable ideas. Specialist Goldfish investigate the particular questions that require evidence or expertise. The Elephant also explores, personally checks the contributions, and owns the decisions about the next baseline.
 
 ## Choose the requested work
 
+- **Research a question:** the user wants to understand a phenomenon, test a claim or decide what to investigate. Use the same Prelude, Recurrent Loop and Coda as for improvement. Advance the explanation and its limits. A well-supported negative finding can answer the question. Research alone authorizes no change to the user's system.
 - **Evolve a baseline:** the user asks to improve a solution, deliverable, architecture, or workflow. Run the exploration loop within the authorized scope and update the working baseline when evidence justifies it.
-- **Review:** the user asks for an independent first impression, specialist critique, or assessment of a lead agent's decision. Follow [review modes](references/review.md), including the distinction between naive and specialist Goldfish. A review-only request ends with findings and the Elephant's judgment.
+- **Review:** the user asks for an independent first impression, specialist critique, or assessment of a lead agent's decision. Follow [review modes](references/review.md), including the distinction between naive and specialist Goldfish. For a first-reply-only request, return the original reply and stop. Otherwise end the review with findings and the Elephant's judgment.
 - **Shift Left:** when asked for an upstream check of the current discussion, send a fresh [Shift Left Goldfish](references/shift-left.md) to reconstruct the goal and examine whether the current route still serves it.
 - **Evidence check:** use the requested [Test Oracle, Metamorphic, or Mutation Goldfish](references/evidence-checks.md) to examine the claim, outcome, or validation mechanism.
 
@@ -22,9 +25,15 @@ Use the requested number of Goldfish, rounds, budget, and scope. Resolve consequ
 
 ## Exploration budget
 
-When evolving a baseline, default to three fresh Goldfish per round and at most three rounds (up to nine Goldfish). A round begins with the current baseline and ends with the Elephant's evaluation and decision about the next move. Use fewer scouts or rounds when sufficient, and honor explicit user counts, time and delegation limits. Standalone reviews and named checks follow the scope of the request.
+For research and baseline evolution, default to three fresh Goldfish per round and at most three rounds (up to nine Goldfish). A round begins with the current baseline and ends with the Elephant's evaluation and decision about the next move. Use fewer scouts or rounds when sufficient, and honor explicit user counts, time and delegation limits. Standalone reviews and named checks follow the scope of the request.
 
 The round's allowance covers creative, specialist, Shift Left and evidence-check Goldfish. Give an early prerequisite check a slot as soon as it is needed, then allocate remaining slots to useful independent routes. If the allowance for the current round is exhausted, evaluate the findings and proceed to another round only if available and worthwhile. Track the remaining allowance across exchanges on the same user outcome. At the final round limit, complete the Elephant's own authorized implementation and verification. Further rounds require a wider allowance from the user if a consequential gap justifies them.
+
+### Working with another workflow
+
+If the user or project also calls for a workflow such as pstack, keep one investigation. The Elephant chooses the question, weighs findings and decides whether another research round is useful. Use the engineering workflow for the relevant task, such as tracing a failure, running an evaluation or implementing a verified change.
+
+Reuse applicable measurements and the existing decision record. Benchmark repetitions can stay inside one round. Count equivalent independent reviewers once against the shared allowance, checking that they had the required independence. Avoid launching another panel or optimization loop for the same question. Preserve required project checks, explicit specialist procedures and authorization boundaries. A Goldfish request alone does not activate another workflow.
 
 ## Shift Left checkpoints
 
@@ -64,23 +73,29 @@ During research and before accepting a consequential conclusion, the Elephant id
 
 Investigate a missing oracle early, and use relationship and mutation checks when evaluating a promising route or the evidence behind a claimed improvement. Apply the checks to the Elephant's own hypotheses and preferred baseline as readily as to a scout's proposal. Select the checks whose findings can change the decision. Reuse an adequate independent result already available, and respect the requested scope, delegation limits, and resource budget. The Elephant inspects the source, reproduces consequential observations when feasible, and updates its judgment based on the evidence returned.
 
-## Evolve the baseline
+## Research or evolve the baseline
 
 ### Prelude — Establish the mountain
 
-Identify the intended result and current best available solution. Inspect the actual artifact, behavior, and evidence. If no working baseline exists, establish an initial candidate or record the observed starting state.
+Identify the original outcome, who would use the answer, and what they could do differently. For an open scientific question, the decision may be which explanation to retain or which prediction to revise. Inspect the actual starting state. Keep a recoverable baseline and compare alternatives against the same constraints, including recovery, maintenance or other costs when relevant.
 
-Choose comparisons capable of distinguishing a better result, including important existing behavior and constraints. Consider the total cost relevant to the goal, such as waiting, repeated work, resources, recovery, and maintenance. Keep a recoverable baseline and evidence sufficient to compare it with new candidates.
+Retrieve prior knowledge that could change the investigation. Check original evidence, relevant earlier trials or authoritative sources as needed. Separate observations from assumptions. Ask what must still be true for an old result to transfer and where it failed. Treat an analogy or a remembered claim as a lead until checked. When prior knowledge could bias discovery, preserve an independent route from the original problem.
 
-Identify the mechanism that makes the outcome difficult. Open the [exploration cards and reasoning methods](references/exploration.md) and choose a useful initial way to think about the problem. Professional method cues include first-principles reasoning, TRIZ (Ideal Final Result, contradiction analysis), Theory of Constraints, morphological analysis, analogical reasoning, and counterfactual reasoning. Select, combine or discover relevant methods from any discipline and turn them into concrete questions or experiments for this task.
+#### Choose the next worthwhile question
+
+Before the first dispatch and after each material finding, trace the largest remaining gap back to the original outcome. Consider both a plausible breakthrough and an assumption whose failure would make the current work unnecessary. **What could we observe that would make us act differently?** Prefer the question most likely to change an important decision or open a substantially better route for the effort and risk involved. If the plausible answers all lead to the same action, take that action within scope or find a more useful question.
+
+Choose the question yourself. When the results surprise you, ask which assumption broke and which new possibility that opens. Resolve the question directly when a cheap check suffices. When a choice matters, briefly explain which observation would change the next move. Ask the user only for missing decisions, permissions or facts that require them.
+
+Use three perspectives as needed. The researcher finds gaps and rival explanations. The mathematician derives predictions, invariants or bounds. The physicist designs a test where the predictions diverge. Use cues such as abduction, value of information, dimensional analysis, TRIZ or counterfactual reasoning. Select, combine or invent methods with the [exploration cards and method cues](references/exploration.md#compose-a-reasoning-approach). These perspectives belong to the Elephant and consume no scout slots.
 
 ### Recurrent Loop — Explore, reason, verify, and reshape
 
-Repeat the following cycle within the exploration budget. Begin each round with the original goal and constraints, the best verified baseline, accumulated evidence, and the most important opportunity or uncertainty. Adjust the reasoning methods and scout assignments as this state evolves.
+Begin each round with the original goal, remaining allowance, best verified baseline and the question selected from the latest evidence. If a series of successful subproblems has left the original outcome untested, revisit that gap before deepening another subproblem. Apply the Shift Left checkpoint when the connection is uncertain.
 
 #### Allocate the round and explore with ambition
 
-Choose the questions or routes that offer the greatest potential improvement or evidence that could change the decision. A useful allocation of three Goldfish is to deepen a promising route, open a substantially different one, and investigate a consequential uncertainty. Change the allocation when the problem warrants it. For example, a missing correctness criterion may justify an early Test Oracle Goldfish, while a wide-open problem may benefit from three creative scouts.
+Allocate scouts by what the question needs. One might adapt prior work, another start independently from first principles and a third look for a decisive counterexample. Change the mix freely. A missing criterion may call for an early Test Oracle, while a wide-open opportunity may warrant three creative scouts.
 
 Use the [exploration cards and professional reasoning methods](references/exploration.md#compose-a-reasoning-approach). Deliberately choose cards when the evidence suggests a direction. For open creative exploration, draw distinct seed cards for the creative scouts and optionally combine them with lenses or named reasoning methods. The Elephant and Goldfish can draw again, choose or combine methods, or invent new directions. Give a wild or radical departure a chance when its potential payoff justifies a reversible experiment. Ask what could make an order-of-magnitude improvement possible.
 
@@ -96,6 +111,8 @@ Use the [review questions](references/questions.md) when a scout needs to examin
 
 The Elephant reads the original evidence and extracts the useful mechanism, supporting observations, assumptions, and failure conditions from the scouts' contributions. Revisit the professional method cues and select, combine or discover methods that could reveal a stronger solution, including a way around a limitation shared by the scouts' routes. Apply the methods to the actual findings and form the Elephant's own candidate where a worthwhile opportunity exists. Ask which new result would demonstrate its value.
 
+When explanations compete, predict how each would behave under a revealing change before seeing the result. Try the smallest discriminating case. Hold other relevant factors steady or report what remains entangled. If both explanations survive, use the remaining difference to choose the next observation. Distinguish selecting a supplied solution from discovering one by checking what was already provided.
+
 Treat creative proposals as candidates for testing. Personally test the high-value ideas, starting with the smallest experiment that could rule out or strengthen the route. Where practical, compare the promising candidates and the baseline using the same inputs, environment, and user-visible success conditions. Exercise the relevant success and failure paths, and use new representative inputs when an approach may have overfit the evidence used to select it. Distinguish measured results from proposals, simulations, and unverified assumptions.
 
 Use the appropriate evidence-check Goldfish when a correctness claim or the validity of its acceptance check is in doubt. A demonstrated gap in a validator limits the conclusions that its passing results can support. Correct and retest that gap within the authorized scope before relying on the affected claim, or report the remaining uncertainty.
@@ -110,7 +127,7 @@ When an improvement is verified and implementation is authorized, apply it to th
 
 #### Decide the next round or stop
 
-After each round, carry forward the original goal and constraints, the best verified baseline and its evidence, useful strengths and exclusions from other routes, learned reasoning methods, and the most consequential uncertainty or opportunity that remains. Reassess how another round could improve the result or obtain evidence that would change the decision. Allocate the next assignments, cards and reasoning methods according to that updated state. Give fresh Goldfish the relevant artifact and verified observations while preserving their independent starts.
+After each round, update what is supported, weakened or still unknown. Preserve the strongest baseline, useful alternatives and exclusions with their conditions. Return to [the next worthwhile question](#choose-the-next-worthwhile-question) in light of the new evidence. Let a failed prediction redirect the research, including back to the user's actual task. A question that the Elephant can already answer needs no further dispatch.
 
 If a promising direction stalls, consider a new discipline, wild departure or major redesign when the potential improvement warrants another experiment. Repeating a route needs a new observation or method capable of changing the outcome. Proceed to the Coda when the goal is met, the remaining routes offer insufficient expected benefit, or the round allowance is reached. Respect cancellation, permissions, and resource limits immediately.
 
@@ -118,4 +135,4 @@ If a promising direction stalls, consider a new discipline, wild departure or ma
 
 Complete the Elephant's authorized work and check the actual final result against the original outcome and constraints. If final verification reveals a consequential gap, resolve it within scope and use an available round only when independent exploration would change the result. Report the best verified result, the changes and useful exclusions that led to it, and any remaining consequential limitation or user-owned next decision.
 
-Retain verified improvements and the reasoning methods that helped achieve them, along with their applicable conditions and important counterexamples. Turn recurring useful methods or findings into candidate exploration cards and test their generality before treating them as reusable methods.
+State what changed the conclusion, where it applies and what would overturn it. If an important gap remains, name the next worthwhile question and why its answer matters. When the goal is settled, finish. Carry useful methods and counterexamples in the current task or an authorized project record. Keep private findings out of shared skills and examples. Test generality before promoting a discovery to a reusable card.
