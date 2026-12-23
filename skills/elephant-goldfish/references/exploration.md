@@ -26,6 +26,10 @@ For a complementary question, select a useful lens such as one of these:
 
 Combine an ambition card and a lens when they lead to a worthwhile experiment. Optionally add independent emphasis on simplification or on explaining the proposed mechanism and its expected effect. The AlphaEvolve sampler uses a 20% simplification modifier and a 50% explanation modifier as illustrative choices. Use such emphasis when it helps the task. Every consequential claim still needs appropriate evidence.
 
+Adapt this neutral creative assignment to the authorized work:
+
+> Start from the supplied goal, constraints and original material. Use the assigned exploration card and any suggested reasoning method as starting cues. Seek a distinctive route independently, and select or discover a better method when useful. Explain the idea, the assumption or limitation it addresses, the potential user benefit, and the smallest useful way to test it. Run a small authorized test if it would materially improve the finding. Return the actual observations and how to reproduce them, any relevant limits, and what remains a hypothesis. If the route fails, share what it rules out and what could still work.
+
 ## Compose a reasoning approach
 
 Choose a card for direction and a method for the question at hand. Borrow, combine or invent methods freely. A cue earns its place when it changes a prediction, a test or a decision.
