@@ -4,7 +4,7 @@ description: >-
   Choose the next research question, compare solutions or request an independent review. Supports blind readings, specialist critique, Shift Left, Test Oracle, Metamorphic and Mutation checks. Use for Elephant & Goldfish, Goldfish research, exploration cards, independent exploration rounds, named Goldfish reviews, 大象與金魚, 大象和金魚, 大象和金鱼, 派金魚, 派出金魚, 派金鱼, 金魚爬山, 金鱼爬山, 金鱼模式, 探索抽卡, 直覺金魚, 專業金魚, 向左看, 코끼리와 금붕어, Elefante y pez dorado or ゾウと金魚.
 license: LicenseRef-MITNC-1.0
 metadata:
-  version: "0.6.0"
+  version: "0.6.1"
 ---
 
 # Elephant & Goldfish · 大象與金魚

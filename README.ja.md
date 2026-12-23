@@ -26,15 +26,15 @@
 
 ## Codex にインストール
 
-Codex のチャットに次の 1 行を貼り付けると、v0.6.0 の「ゾウと金魚」だけをインストールできます。
+Codex のチャットに次の 1 行を貼り付けると、v0.6.1 の「ゾウと金魚」だけをインストールできます。
 
 ```text
-$skill-installer https://github.com/pengpengkuku/Pengpengskills/tree/v0.6.0/skills/elephant-goldfish
+$skill-installer https://github.com/pengpengkuku/Pengpengskills/tree/v0.6.1/skills/elephant-goldfish
 ```
 
 次のメッセージで `$elephant-goldfish` と入力します。スキル一覧に表示されない場合は Codex を再起動してください。
 
-手動で導入する場合は[リリースをダウンロード](https://github.com/pengpengkuku/Pengpengskills/releases/tag/v0.6.0)し、`skills/elephant-goldfish` フォルダーごと `~/.agents/skills/` にコピーします。同名のフォルダーがあれば先に内容を比較してください。[プラグインとして一括で導入する方法（英語）](docs/guide.md#install-the-collection-in-codex)もあります。いずれかの方法を選んでください。
+手動で導入する場合は[リリースをダウンロード](https://github.com/pengpengkuku/Pengpengskills/releases/tag/v0.6.1)し、`skills/elephant-goldfish` フォルダーごと `~/.agents/skills/` にコピーします。同名のフォルダーがあれば先に内容を比較してください。[プラグインとして一括で導入する方法（英語）](docs/guide.md#install-the-collection-in-codex)もあります。いずれかの方法を選んでください。
 
 ## 試してみる
 

@@ -26,15 +26,15 @@
 
 ## Codex에 설치하기
 
-Codex 대화창에 다음 한 줄을 붙여 넣으면 v0.6.0의 코끼리와 금붕어 스킬만 설치할 수 있습니다.
+Codex 대화창에 다음 한 줄을 붙여 넣으면 v0.6.1의 코끼리와 금붕어 스킬만 설치할 수 있습니다.
 
 ```text
-$skill-installer https://github.com/pengpengkuku/Pengpengskills/tree/v0.6.0/skills/elephant-goldfish
+$skill-installer https://github.com/pengpengkuku/Pengpengskills/tree/v0.6.1/skills/elephant-goldfish
 ```
 
 다음 메시지에 `$elephant-goldfish`를 입력하세요. 스킬 목록에 보이지 않으면 Codex를 다시 시작하세요.
 
-수동 설치를 원하면 [릴리스를 다운로드](https://github.com/pengpengkuku/Pengpengskills/releases/tag/v0.6.0)하고 `skills/elephant-goldfish` 폴더 전체를 `~/.agents/skills/`에 복사하세요. 같은 이름의 폴더가 있다면 먼저 내용을 비교하세요. [플러그인으로 전체 스킬 모음을 설치](docs/guide.md#install-the-collection-in-codex)할 수도 있습니다(영문 안내). 설치 방법은 하나만 선택하세요.
+수동 설치를 원하면 [릴리스를 다운로드](https://github.com/pengpengkuku/Pengpengskills/releases/tag/v0.6.1)하고 `skills/elephant-goldfish` 폴더 전체를 `~/.agents/skills/`에 복사하세요. 같은 이름의 폴더가 있다면 먼저 내용을 비교하세요. [플러그인으로 전체 스킬 모음을 설치](docs/guide.md#install-the-collection-in-codex)할 수도 있습니다(영문 안내). 설치 방법은 하나만 선택하세요.
 
 ## 직접 해 보기
 

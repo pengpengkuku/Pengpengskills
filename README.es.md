@@ -26,15 +26,15 @@ El elefante recomendó aplazar el cambio general. Propuso asignar las paletas al
 
 ## Instalar en Codex
 
-Pega esta línea en un chat de Codex para instalar solo Elephant & Goldfish de la versión v0.6.0.
+Pega esta línea en un chat de Codex para instalar solo Elephant & Goldfish de la versión v0.6.1.
 
 ```text
-$skill-installer https://github.com/pengpengkuku/Pengpengskills/tree/v0.6.0/skills/elephant-goldfish
+$skill-installer https://github.com/pengpengkuku/Pengpengskills/tree/v0.6.1/skills/elephant-goldfish
 ```
 
 Escribe `$elephant-goldfish` en el siguiente mensaje. Si la habilidad no aparece en el selector, reinicia Codex.
 
-Para instalarla a mano, [descarga la versión](https://github.com/pengpengkuku/Pengpengskills/releases/tag/v0.6.0) y copia la carpeta `skills/elephant-goldfish` completa en `~/.agents/skills/`. Si ya existe, compara las dos copias antes de sustituirla. También puedes [instalar la colección como complemento (en inglés)](docs/guide.md#install-the-collection-in-codex). Elige un solo método.
+Para instalarla a mano, [descarga la versión](https://github.com/pengpengkuku/Pengpengskills/releases/tag/v0.6.1) y copia la carpeta `skills/elephant-goldfish` completa en `~/.agents/skills/`. Si ya existe, compara las dos copias antes de sustituirla. También puedes [instalar la colección como complemento (en inglés)](docs/guide.md#install-the-collection-in-codex). Elige un solo método.
 
 ## Probar el ejemplo
 
