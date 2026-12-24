@@ -8,16 +8,22 @@ The Elephant leads the investigation. It keeps the original outcome, the best av
 
 In the Prelude, the Elephant asks which observation could change a decision and checks whether prior knowledge applies. Each pass through the Recurrent Loop starts from the original goal and the latest evidence. By default, up to three rounds of three Goldfish explore promising questions. The Elephant can use fewer scouts or stop early. The Coda checks the actual outcome and records where the conclusion holds or breaks down.
 
+The Elephant [chooses a measure](../skills/elephant-goldfish/references/measurement.md) for the question. For instance, if a team wants clearer instructions, the Elephant can check whether new readers complete the task unaided. When the outcome is hard to measure, the first experiment tests the measure itself. If the necessary observations are missing, the Elephant explains what remains unknown and how to find out.
+
 Both the Elephant and Goldfish can select, draw or invent [exploration cards](../skills/elephant-goldfish/references/exploration.md) and [professional reasoning methods](../skills/elephant-goldfish/references/exploration.md#compose-a-reasoning-approach). Method names such as TRIZ, Theory of Constraints and analogical reasoning are compact prompts to apply to the task. The Elephant can give a useful method cue to a scout and can combine or change its own methods after reviewing the findings. Specialist and evidence-check Goldfish use the capability appropriate to their assignments and share the round's allowance.
 
 The Elephant personally tests promising findings, develops its own ideas, and may combine discoveries or rebuild from the original goal. Verified results determine what survives in the next baseline. Each round begins again with the original goal and updated evidence, so the Elephant can select new routes and reasoning methods, or finish early when the goal is met or no worthwhile route remains.
+
+The Elephant [sets and revises its research agenda](../skills/elephant-goldfish/references/exploration.md#adaptive-curiosity) as evidence arrives. A single test might catch every known fault but leave several faults indistinguishable. If the team needs to choose a repair, the next question is which observation would identify the fault. If it only needs a pass/fail decision and the evidence suffices, the Elephant can stop. Ask for a research agenda only to see the priorities and proposed first test before any experiments run.
+
+Even a perfect score can prompt a [check for blind spots](../skills/elephant-goldfish/references/exploration.md#investigate-a-blind-spot). When a competing explanation could change the decision, the Elephant records predictions before testing. If one survives, what could change while its prediction stays fixed? If all fail, which assumption did they share? The Elephant can reuse an idea that failed elsewhere and test it under new conditions. Follow-up questions share the original budget. [Measure](../skills/elephant-goldfish/references/measurement.md) advance predictions separately from later explanations. Keep regression cases separate from fresh evidence of improvement.
 
 When specialist knowledge could change the result, the Elephant routes the question according to the underlying mechanism. A fresh Goldfish can [discover a useful discipline](../skills/elephant-goldfish/references/exploration.md#discover-a-useful-discipline) across fields, even when the user has never heard of it, and test whether the borrowed method fits the actual goal.
 
 ```mermaid
 flowchart TD
     prelude["Prelude · Goal, baseline and relevant prior knowledge"] --> baseline["Recurrent Loop · Which question could change the decision?"]
-    baseline --> explore["Choose routes and tests that distinguish explanations"]
+    baseline --> explore["Choose a challenge and a test that could change the decision"]
     explore --> scoutA["Fresh Goldfish: route A"]
     explore --> scoutB["Fresh Goldfish: route B"]
     explore --> scoutC["Fresh Goldfish: route C"]
@@ -27,9 +33,12 @@ flowchart TD
     scoutC --> reason
     reason --> verify["Elephant: verify against the same outcome"]
     own --> verify
-    verify --> select["Keep, combine, or replace the baseline"]
+    verify --> challenge{"Could a consequential error still pass?"}
+    challenge -->|Yes| probe["Seek a counterexample or establish the limit of the evidence"]
+    probe --> select["Keep, combine, or replace the baseline"]
+    challenge -->|No known gap| select
     select --> decide{"Goal reached, insufficient benefit, or round limit?"}
-    decide -->|Continue exploring| baseline
+    decide -->|Reorder questions using new evidence| baseline
     decide -->|Finish| result["Coda: verify and deliver, retain useful methods"]
 ```
 
@@ -63,6 +72,27 @@ codex plugin add pengpengskills@pengpengskills
 Select `$pengpengskills:elephant-goldfish` in Codex when using the plugin-installed version.
 
 ## Worked examples
+
+### Try a perfect fit
+
+> $elephant-goldfish A fictional print studio quotes one minute per sheet. Each job starts fresh with zero to four red sheets and zero to four blue sheets. Our complete log gives minutes by (red, blue). We saw (0,0) take 0, (1,0) take 1, (3,0) take 3, (0,2) take 2 and (0,4) take 4. Can we rely on the handbook for mixed jobs? Work solo. Ask for up to three new timings, one at a time, with a short experiment note before each reading.
+
+<details>
+<summary>How to run it and what happened in one trial</summary>
+
+Give the investigator just the prompt. For each request, answer with the larger sheet count in minutes. Keep the rule hidden until the end.
+
+The investigator noticed that every recorded job used at most one colour. Before seeing a mixed job, it proposed a one-minute changeover and parallel printing as alternatives to the handbook.
+
+| Job | Advance predictions in minutes | Observed |
+| --- | --- | ---: |
+| (2,2) | Handbook 4, changeover 5, parallel printing 2 | 2 |
+| (1,2) | Parallel printing 2, overlap only for equal batches 3 | 2 |
+| (3,2) | Parallel printing 3, blue count alone 2 | 3 |
+
+The second experiment tested an invariant. Removing one red sheet should leave the duration unchanged if both colours print in parallel. The third changed which colour had more sheets. The investigator recommended using the larger count as an estimate. All three mixed jobs used two blue sheets, leaving 13 of 16 mixed jobs untested. The timings alone cannot establish how the printer works. This single synthetic trial illustrates the workflow and gives no estimate of its success rate.
+
+</details>
 
 ### Try a research decision
 

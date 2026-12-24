@@ -2,6 +2,27 @@
 
 The cards are starting points for invention and discovery. The Elephant can use them for its own next move and can assign a card to a fresh Goldfish or let that scout select or invent one. Select an appropriate direction deliberately when evidence suggests it. For stochastic exploration, use an available random source and keep track of the draw when that helps compare or reproduce attempts.
 
+## Adaptive curiosity
+
+Keep a small working agenda for the current task. For each serious contender, identify the decision it could change, the cheapest revealing observation and what you would do with either result. When a new clue appears, check whether it overturns the priority of the current question. Set aside unrelated discoveries and name what evidence would make a deferred question worth reopening.
+
+Judge learning by what evidence changed. On comparable trials, look for smaller prediction errors, tighter bounds, an eliminated explanation or a newly reproducible failure. A high score can hide a blind spot. A large error can be noise. If progress is unknown, try a cheap probe before committing a round. Allow a promising unfamiliar route a small reversible test even without a track record.
+
+### Choose the pressure
+
+Pick, combine or invent a challenge that fits the obstacle. The Elephant can run it directly or give a creative Goldfish a short cue.
+
+| Evidence | A useful challenge |
+| --- | --- |
+| Easy successes leave the real limit open | Seek a bound or tighten one resource in a reversible trial. Check what breaks first. |
+| Plausible routes converge on the same answer | Try to falsify it or construct a competitor from different assumptions. |
+| A surprising success or failure repeats | Isolate the smallest contrast. Predict a consequence outside the cases that suggested it. |
+| Gains depend on familiar examples | Transfer the idea to an independent setting while preserving the relevant constraints. |
+| Further tuning yields little | Remove an assumed step or rebuild from the underlying need. |
+| The question is currently too hard to test | Reduce it to a prerequisite or find a way to observe the missing signal. |
+
+Test the new prediction within the original constraints. Label any relaxed constraint as a separate experiment. Keep the better verified baseline. Switch or stop if the only remaining work repeats an uninformative test, optimizes an irrelevant score or requires unavailable evidence. Follow-up questions share the remaining rounds and permissions. Keep the agenda within the task unless authorized to save it.
+
 ## Ambition: how far to explore
 
 | Seed card | Starting question |
@@ -55,15 +76,27 @@ The useful result may be an established technique from an unexpected discipline,
 
 **Synthetic example.** At a fictional event, 60 attendees arrive within ten minutes and two volunteers each process about one attendee per minute. A fresh cross-disciplinary scout identified queueing theory and operations research as relevant fields. The nominal capacity during the initial ten minutes is 20 check-ins, leaving about 40 attendees outstanding. In an independently checked synthetic two-server simulation, six arrivals at each minute mark for ten minutes yielded an average queue wait of ten minutes. Five-person arrival windows every three minutes reduced the simulated average wait to 0.8 minutes without adding volunteers, while extending the final completion from minute 30 to minute 36. This identifies the opportunity and its tradeoff. A real trial would need actual arrival patterns, measured service times and the feasibility of staggered arrival windows.
 
+## Investigate a blind spot
+
+Start with the decision a discovery would change. Even with no anomaly, set the explanation aside and keep the observations. What did the evidence never vary independently? Choose, combine or invent a method. The Elephant can use it directly or offer a creative Goldfish a cue and ask for a prediction with a way to disprove it. Keep blind readings neutral.
+
+- **Perfect fit · observational equivalence.** Find two cases the baseline treats alike. Break a correlation, change scale or reverse the order. What mechanism fits every observation yet predicts a difference here? State the contrast before measuring.
+- **Several explanations fit · experimental design.** Seek high information gain for the cost. Which feasible observation would separate the consequential alternatives? Check predictions yourself. Leave room for every candidate to fail. A correct forecast alone cannot establish its cause.
+- **One survivor · metamorphic testing.** Hold its predicted result fixed. Vary a neglected condition, preferably one that would change the predictions of discarded rivals. Check that the intervention worked. Another input with the same predictions from everyone may repeat the same blind spot.
+- **All predictions miss · abduction.** Check units, sampling and the measuring instrument against an independent reference. Reproduce the smallest failure beside a nearby success. Which shared assumption broke? Salvage a mechanism from a failed idea only where its conditions could hold. Derive a new prediction and test it on fresh evidence.
+- **No separating test in reach.** Distinguish an untried test, an inaccessible observation and proven agreement across the relevant domain. A failed search alone leaves the question open. If behavior suffices, report the supported range. If the mechanism matters, seek a different source or state the missing evidence.
+
+Ask what the finding invalidates. A wrong answer calls for a new candidate. A check that accepted it needs a counterexample and a valid control. A blind spot in how tests were chosen can become the next research question. Repeat only while the answer could change the original decision. The Elephant owns this recursion. Subquestions never restart the scout allowance.
+
+Keep the original score intact. When changing a benchmark, compare old and new candidates on the same revised cases and report this separately. A case used to design a fix can detect recurrence. Reserve independent material to test transfer. Never silently change a user-defined success criterion.
+
 ## Let useful discoveries become new cards
 
 The seed cards and reasoning methods are deliberately open to extension. A Goldfish or the Elephant can discover a better route, find an established method in a new discipline, or compose a new reasoning approach. Describe the trigger, the method and its concrete application, the observed result, and the conditions under which it may fail. Reapply it to a different or contrary case when that can establish whether the finding generalizes.
 
 Keep distinctive candidates and findings when they provide a useful basis for a later experiment. A candidate with an exceptional strength and a serious weakness may still contribute that strength to a new combination. Recombination needs its own comparison. The result may be stronger, unchanged, or worse. Use real outcomes to decide which parts survive.
 
-The Elephant retains the best usable baseline while it tests ambitious alternatives in the authorized scope. It can restart from a radically different premise, restructure several components at once, or use a learned card in the next round. Continue within the exploration allowance as long as another route can plausibly produce a worthwhile improvement or new evidence. A failed trial is grounds to reconsider the route in view of what has actually been learned.
-
-For the next round, start with the original goal, the updated baseline, and what the experiments have established. The next card, reasoning method and research question can build on a useful discovery, challenge the current approach, or seek the evidence that would distinguish the remaining alternatives. Allocate them within the remaining exploration budget. In the Coda, retain the methods whose application proved useful and identify their scope of use.
+Separate an improvement to this answer from an improvement to research practice. Compare a promising method with the prior approach on fresh tasks under comparable budgets, including a case where the original should stand. Keep ties, regressions and costs visible. Use a provisional method in the current investigation when helpful. Persistent changes to a skill, benchmark or memory require authorization and appropriate privacy review.
 
 ## Example of a round transition
 
@@ -75,6 +108,9 @@ The Elephant combined the prefix recurrence with binary search using the correct
 
 ## Public method sources
 
+- [NIST on sequential experiments](https://itl.nist.gov/div898/handbook/pri/section1/pri14.htm) and the [Center for Open Science on preregistration](https://www.cos.io/initiatives/prereg) inform the use of successive tests and the distinction between predictions and later explanations.
+
+- [Oudeyer, Kaplan and Hafner on intrinsic motivation](https://infoscience.epfl.ch/entities/publication/35c38488-2f5f-47c8-b02d-6955cde0fa43) inspired the use of learning progress when choosing questions. [Snell et al. on test-time compute](https://arxiv.org/abs/2408.03314) motivated adapting the effort to the difficulty of the task.
 - [AlphaEvolve stochastic prompt sampler](https://github.com/google-deepmind/alphaevolve/blob/c42694909d50f92cb01c2d50916f022b1c7e74d1/src/components/prompting.py#L104-L158) inspired the five equally weighted creativity directions and independently selected emphasis.
 - [AlphaEvolve evolution database](https://github.com/google-deepmind/alphaevolve/blob/c42694909d50f92cb01c2d50916f022b1c7e74d1/src/components/evolution_database.py) and the [AlphaEvolve paper, sections 2.2 and 2.5](https://arxiv.org/html/2506.13131v1) inspired prompt variation and maintaining diverse useful candidates during improvement.
 - The [AlphaEvolve paper, sections 2.3 and 2.4](https://arxiv.org/html/2506.13131v1) also describes combining models of different inference costs and evaluating candidates in stages, which inspired the allocation of creative scouting and deeper validation.

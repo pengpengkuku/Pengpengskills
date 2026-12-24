@@ -8,6 +8,8 @@ Elephant & Goldfish is a research skill for Codex. Use it when a metric looks co
 
 [Install in Codex](#install-in-codex) · [Try it](#try-it) · [How it works](docs/guide.md#how-it-works) · [Agent entry · `$elephant-goldfish`](skills/elephant-goldfish/SKILL.md)
 
+**New in v0.9.0** · When every example fits, the Elephant asks what has never been varied, predicts how rival explanations would differ and tests a case that could change your decision. [Try the print studio example](docs/guide.md#try-a-perfect-fit).
+
 ## A faster tool. Better results?
 
 A fictional art school cut four seconds off the loading time of a new palette tool. **74%** of students using it finished a painting that met the grading criteria in class, compared with **66%** using the old tool. Should every class switch?
@@ -26,15 +28,15 @@ The recommendation was to hold off on switching every class. Next, randomly assi
 
 ## Install in Codex
 
-Paste this into a Codex chat to install the individual skill from v0.6.1.
+Paste this into a Codex chat to install the individual skill from v0.9.0.
 
 ```text
-$skill-installer https://github.com/pengpengkuku/Pengpengskills/tree/v0.6.1/skills/elephant-goldfish
+$skill-installer https://github.com/pengpengkuku/Pengpengskills/tree/v0.9.0/skills/elephant-goldfish
 ```
 
 In your next message, type `$elephant-goldfish`. If it doesn't appear in the skill picker, restart Codex.
 
-Prefer to install manually? [Download the release](https://github.com/pengpengkuku/Pengpengskills/releases/tag/v0.6.1) and copy the entire `skills/elephant-goldfish` folder into `~/.agents/skills/`. Compare any existing copy first. You can also [install the collection as a plugin](docs/guide.md#install-the-collection-in-codex). Choose one installation method.
+Prefer to install manually? [Download the release](https://github.com/pengpengkuku/Pengpengskills/releases/tag/v0.9.0) and copy the entire `skills/elephant-goldfish` folder into `~/.agents/skills/`. Compare any existing copy first. You can also [install the collection as a plugin](docs/guide.md#install-the-collection-in-codex). Choose one installation method.
 
 ## Try it
 
