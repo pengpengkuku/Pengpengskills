@@ -4,7 +4,7 @@ description: >-
   Set a research agenda, pursue unexpected findings, design measures, uncover benchmark blind spots, compare solutions or request an independent review. Supports blind readings, specialist critique, Shift Left, Test Oracle, Metamorphic and Mutation checks. Use for Elephant & Goldfish, Goldfish research, exploration cards, independent exploration rounds, named Goldfish reviews, 大象與金魚, 大象和金魚, 大象和金鱼, 派金魚, 派出金魚, 派金鱼, 金魚爬山, 金鱼爬山, 金鱼模式, 探索抽卡, 直覺金魚, 專業金魚, 向左看, 코끼리와 금붕어, Elefante y pez dorado or ゾウと金魚.
 license: LicenseRef-MITNC-1.0
 metadata:
-  version: "0.9.0"
+  version: "0.10.0"
 ---
 
 # Elephant & Goldfish · 大象與金魚
@@ -46,7 +46,9 @@ When the user or project also calls for a workflow such as pstack, keep one inve
 
 ### Prelude
 
-Identify the decision, who depends on it and what counts as success. Reproduce the current baseline. Record its predictions, scope and cost separately from the benchmark used to judge it. Preserve the original criteria and reserve fresh evidence where feasible. Check prior work against original sources and counterexamples. Separate observations from assumptions. Preserve a fresh route when prior knowledge could bias discovery.
+Identify the decision, who depends on it and what counts as success. Reproduce the baseline. Record its predictions, scope and cost separately from the benchmark. Preserve the original criteria and reserve fresh evidence where feasible. Check prior work against originals and counterexamples. Keep a fresh route open when prior knowledge could bias discovery.
+
+**Identifiability.** Could two situations look identical yet require different actions? Separate what is already decidable from what depends on an assumption. **Evidence Provenance.** Trace a pivotal claim and its check to their sources. If both inherit the same possible error, seek an independent observation that could expose it.
 
 **Choose a measure before judging results.** Derive the simplest reproducible observation from the goal. Define the unit, comparison and decision rule. Check that the baseline leaves room to meet it. If measurement is unclear, saturated or easy to game, [research how to measure it first](references/measurement.md). Test the measure within the same budget. Keep unsupported scores `Unknown` and name the missing evidence.
 
@@ -56,16 +58,18 @@ Identify the decision, who depends on it and what counts as success. Reproduce t
 
 **Adapt the challenge to the evidence.** Weigh impact, achievable learning, risk and cost. Deepen a productive route, raise the difficulty when easy wins conceal a limit, or change direction when comparable tests stop teaching you anything. When routes compete or progress stalls, [choose the pressure and update the agenda](references/exploration.md#adaptive-curiosity). Explain consequential changes briefly.
 
-As a researcher, seek rival explanations. As a mathematician, derive predictions, invariants or bounds. As a physicist, design a test where predictions diverge. These perspectives use no scout slots. Combine or invent methods as useful, from abduction and value of information to dimensional analysis or TRIZ.
+As a researcher, seek rival explanations. As a mathematician, derive predictions, invariants or bounds. As a physicist, design a test where predictions diverge. These perspectives use no scout slots. Treat method names throughout as cues. Choose, combine or invent methods as useful, from value of information to dimensional analysis or TRIZ.
 
 ### Recurrent Loop
 
 1. **Refocus · backcasting.** Work backward from the user's final decision. Which observation would change it? Revisit the original goal, constraints, verified baseline and remaining allowance. If a subproblem is solved, check whether the result settles the real question.
 2. **Explore.** Choose assignments to suit the question. Mix prior work, an independent alternative or a counterexample as useful. For creative routes, use [exploration cards](references/exploration.md). Draw distinct seeds for open exploration. Consider radical departures with large potential gains and reversible tests. Ask for a mechanism, expected benefit and smallest useful experiment.
-3. **Predict · strong inference.** When discovery matters, even a perfect fit deserves a plausible rival consistent with the observations. Before seeing the result, record a discriminating case and each expected outcome in the working notes. Prefer numbers, bounds or a clear direction. [Choose a test](references/exploration.md#investigate-a-blind-spot) worth its cost. Reuse existing evidence first.
-4. **Verify and challenge.** Check originals, reproduce key observations and recompute scores yourself. Compare on the same cases, criteria, environment and budget. Include failures, ties, costs and confounders. If one explanation survives, test an **invariant** by changing a condition it treats as irrelevant. If all fail, check the measurement, keep the observations and use **abduction** to propose a mechanism outside the list. Test a fresh consequence before claiming a [discovery](references/measurement.md#choose-what-to-count).
-5. **Reshape.** Resolve conflicts at their source. Salvage strengths from losing candidates. Test each combination as a new candidate. Keep the strongest verified baseline. Preserve counterexamples as regression cases, separate from unseen tests. Apply authorized improvements and check the original entry point.
-6. **Recur or stop.** Compare what you expected to learn with what changed. Turn a verified gap or unexpected success into the [next question](#choose-the-next-worthwhile-question) about the result, method or benchmark. Reorder or retire other questions. Return to the original decision within the same budget. Stop when the goal is met, further evidence would add too little or the allowance is spent. Respect cancellation immediately.
+3. **Predict · strong inference.** When discovery matters, challenge even a perfect fit with a plausible rival. Before observing the result, record where predictions diverge and what each implies for the decision. Prefer numbers, bounds or a clear direction.
+4. **Create evidence · Optimal Experimental Design.** Reuse existing evidence first. If it cannot separate the live choices, [design a discriminating observation](references/exploration.md#investigate-a-blind-spot). Can authorized work itself reveal the difference (**Dual Control**)? Weigh information gain about the decision against total cost across possible outcomes. After each reading, choose again or stop (**Sequential Decision Making**).
+5. **Verify.** Check findings against the originals for scope, time and units. Reproduce pivotal observations and recompute scores yourself. Challenge the premise behind an optimality or impossibility claim. When cheap, enumerate the possibilities from the original rules. Otherwise justify the bound or narrow the claim.
+6. **Belief Revision.** Trace a valid contradiction to the earliest affected assumption. Change the next test or decision it controls and keep what still holds. If one explanation survives, test an **invariant** by varying a condition it treats as irrelevant. If all fail, check the measure, keep the observations and use **abduction** to propose another mechanism. Test a fresh consequence before claiming a [discovery](references/measurement.md#choose-what-to-count).
+7. **Reshape.** Combine useful parts, even from losing candidates. Test each combination anew. Compare candidates on the same cases, criteria, environment and budget. Include failures, ties, costs and confounders. Keep the strongest verified baseline. Preserve counterexamples as regression cases separate from unseen tests. Apply authorized improvements and check the original entry point.
+8. **Recur or stop.** Compare expected learning with what changed. Turn a verified gap or unexpected success into the [next question](#choose-the-next-worthwhile-question) about the result, method or benchmark. Reorder or retire other questions. Return to the original decision within budget. Stop when the goal is met, further evidence would add too little or the allowance is spent. Respect cancellation immediately.
 
 ### When to bring in expertise
 
@@ -75,4 +79,10 @@ Combine expertise with [evidence checks](references/evidence-checks.md) when nee
 
 ### Coda
 
-Verify the final outcome against the original goal and constraints. Resolve consequential gaps within scope and remaining allowance. Report the decision, measure, evidence, change from baseline and what could overturn it. Distinguish observations, simulations and hypotheses. Give separate credit for advance predictions and explanations rebuilt after a surprise. Name the next question only if it matters. Keep [useful methods](references/exploration.md#let-useful-discoveries-become-new-cards), conditions and counterexamples in the task or an authorized record. Keep private findings out of shared skills.
+**Variable Binding.** Through summaries and recombination, keep each value and action tied to its subject, conditions, unit and source version. Preserve which conditions can hold together.
+
+**Proof-Carrying Answers.** Use the verified observation or bound to explain the decision. A new reason introduced while writing is a new claim. Test that exact claim or omit it. If an action must wait, tell the affected reader why, what to do meanwhile and what would settle it. Proceed with independent decisions.
+
+**End-to-End Verification.** Read the actual deliverable as its recipient. Check what they would do from the prose, tables and exceptions against the original goal, constraints and applicable originals. Correct discrepancies within scope and budget. Disclose any consequential gap you could not check.
+
+Report the decision, measure, change from baseline and what could overturn it. Distinguish observations, simulations and hypotheses, advance predictions and later explanations. Name the next question only if it matters. Keep [useful methods](references/exploration.md#let-useful-discoveries-become-new-cards), conditions and counterexamples in the task or an authorized record. Keep private findings out of shared skills.

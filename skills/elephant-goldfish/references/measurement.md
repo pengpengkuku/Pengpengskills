@@ -17,6 +17,7 @@ Select or invent only the measures that could change the decision. A single meas
 | Question | Possible measure | Check |
 | --- | --- | --- |
 | Is it correct? | Correct outcomes / eligible cases, or error in the user's units | Separate critical failures and unsupported explanations from prediction accuracy. |
+| Did the finding survive delivery? | Correct actions / required decisions and supported reasons / required explanations | Check what the recipient would do. Count necessary changes, mistaken reversals and unresolved cases separately. A correct total can hide a swap. |
 | Can the benchmark catch mistakes? | Distinct faults exposed / predefined valid fault types | Require a passing control. Exclude proven equivalents and duplicates. List missed faults. |
 | Does it transfer? | Paired results on independent cases, including regressions | Keep examples used to design the fix in a separate regression set. |
 | Did we discover something? | Distinct verified findings under equal budgets | Count a root cause once, only if it was absent from the starting baseline, can be independently reproduced and changes a conclusion, decision or scope. Avoid percentages when the universe of possible discoveries is open. |

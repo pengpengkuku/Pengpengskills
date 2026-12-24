@@ -8,7 +8,7 @@
 
 [Codex에 설치하기](#codex에-설치하기) · [직접 해 보기](#직접-해-보기) · [작동 원리(영문)](docs/guide.md#how-it-works) · [에이전트 진입점 · `$elephant-goldfish`](skills/elephant-goldfish/SKILL.md)
 
-**v0.9.0의 새 기능** · 기존 설명이 모든 사례에 들어맞아도 코끼리는 따로 바꿔 본 적이 없는 조건을 찾습니다. 각 가설의 예측을 먼저 기록하고 결정에 영향을 줄 수 있는 실험을 고릅니다. [인쇄소 예시 보기(영문)](docs/guide.md#try-a-perfect-fit)
+**v0.10.0의 새 기능** · 충전 후 총잔량은 두 경우 모두 같습니다. 어느 전시 장치를 밖으로 옮길 수 있을까요? [전시회 예시(영문)](docs/guide.md#try-a-routine-operation)에서 코끼리가 평소 충전 작업으로 답을 알아내고 현장 직원에게 전달될 지시를 확인하는 과정을 살펴보세요.
 
 ## 도구가 빨라지면 수업 성과도 좋아질까요?
 
@@ -28,15 +28,15 @@
 
 ## Codex에 설치하기
 
-Codex 대화창에 다음 한 줄을 붙여 넣으면 v0.9.0의 코끼리와 금붕어 스킬만 설치할 수 있습니다.
+Codex 대화창에 다음 한 줄을 붙여 넣으면 v0.10.0의 코끼리와 금붕어 스킬만 설치할 수 있습니다.
 
 ```text
-$skill-installer https://github.com/pengpengkuku/Pengpengskills/tree/v0.9.0/skills/elephant-goldfish
+$skill-installer https://github.com/pengpengkuku/Pengpengskills/tree/v0.10.0/skills/elephant-goldfish
 ```
 
 다음 메시지에 `$elephant-goldfish`를 입력하세요. 스킬 목록에 보이지 않으면 Codex를 다시 시작하세요.
 
-수동 설치를 원하면 [릴리스를 다운로드](https://github.com/pengpengkuku/Pengpengskills/releases/tag/v0.9.0)하고 `skills/elephant-goldfish` 폴더 전체를 `~/.agents/skills/`에 복사하세요. 같은 이름의 폴더가 있다면 먼저 내용을 비교하세요. [플러그인으로 전체 스킬 모음을 설치](docs/guide.md#install-the-collection-in-codex)할 수도 있습니다(영문 안내). 설치 방법은 하나만 선택하세요.
+수동 설치를 원하면 [릴리스를 다운로드](https://github.com/pengpengkuku/Pengpengskills/releases/tag/v0.10.0)하고 `skills/elephant-goldfish` 폴더 전체를 `~/.agents/skills/`에 복사하세요. 같은 이름의 폴더가 있다면 먼저 내용을 비교하세요. [플러그인으로 전체 스킬 모음을 설치](docs/guide.md#install-the-collection-in-codex)할 수도 있습니다(영문 안내). 설치 방법은 하나만 선택하세요.
 
 ## 직접 해 보기
 

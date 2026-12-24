@@ -6,7 +6,7 @@
 
 The Elephant leads the investigation. It keeps the original outcome, the best available explanation or solution, and a growing body of evidence in view. Each Goldfish starts afresh and brings back an idea, an experiment or a finding.
 
-In the Prelude, the Elephant asks which observation could change a decision and checks whether prior knowledge applies. Each pass through the Recurrent Loop starts from the original goal and the latest evidence. By default, up to three rounds of three Goldfish explore promising questions. The Elephant can use fewer scouts or stop early. The Coda checks the actual outcome and records where the conclusion holds or breaks down.
+In the **Prelude**, the Elephant asks whether two situations could look identical yet call for different decisions. It checks where the evidence came from, including any source shared with a verifier. In the **Recurrent Loop**, it can [use routine work to tell those situations apart](#try-a-routine-operation) and revise the decisions the new evidence affects. The default is three Goldfish per round for at most three rounds. The Elephant can use fewer or stop early. In the **Coda**, it checks the instructions the recipient will actually follow and the evidence for each consequential claim.
 
 The Elephant [chooses a measure](../skills/elephant-goldfish/references/measurement.md) for the question. For instance, if a team wants clearer instructions, the Elephant can check whether new readers complete the task unaided. When the outcome is hard to measure, the first experiment tests the measure itself. If the necessary observations are missing, the Elephant explains what remains unknown and how to find out.
 
@@ -22,7 +22,7 @@ When specialist knowledge could change the result, the Elephant routes the quest
 
 ```mermaid
 flowchart TD
-    prelude["Prelude · Goal, baseline and relevant prior knowledge"] --> baseline["Recurrent Loop · Which question could change the decision?"]
+    prelude["Prelude · Goal, baseline and what the evidence can distinguish"] --> baseline["Recurrent Loop · Which question could change the decision?"]
     baseline --> explore["Choose a challenge and a test that could change the decision"]
     explore --> scoutA["Fresh Goldfish: route A"]
     explore --> scoutB["Fresh Goldfish: route B"]
@@ -34,12 +34,12 @@ flowchart TD
     reason --> verify["Elephant: verify against the same outcome"]
     own --> verify
     verify --> challenge{"Could a consequential error still pass?"}
-    challenge -->|Yes| probe["Seek a counterexample or establish the limit of the evidence"]
+    challenge -->|Yes| probe["Create a revealing observation or establish the limit of the evidence"]
     probe --> select["Keep, combine, or replace the baseline"]
     challenge -->|No known gap| select
     select --> decide{"Goal reached, insufficient benefit, or round limit?"}
     decide -->|Reorder questions using new evidence| baseline
-    decide -->|Finish| result["Coda: verify and deliver, retain useful methods"]
+    decide -->|Finish| result["Coda · Check the reasoning and the action the recipient will take"]
 ```
 
 The skill works independently. Where an engineering workflow such as pstack is already in use, [share the investigation](../skills/elephant-goldfish/SKILL.md#working-with-another-workflow). The Elephant selects the research question. Existing benchmarks, reviews and project checks can supply the evidence.
@@ -72,6 +72,21 @@ codex plugin add pengpengskills@pengpengskills
 Select `$pengpengskills:elephant-goldfish` in Codex when using the plugin-installed version.
 
 ## Worked examples
+
+### Try a routine operation
+
+> Use $elephant-goldfish solo. Two fictional fair displays, Alder and Birch, start with 2 and 4 charge units in some order. Their controller reads 6 total and LOW. Each scheduled top-up adds 2 units to one display and reports the pair's total and alarm. LOW means either display has less than 3 units. Otherwise it reads READY. Request exactly one top-up for each in either order, one at a time. Cedar has 5 units on a separate circuit. Give the crew a short message. Move a display outdoors if it has at least 6 units in dry weather or 7 in wet weather. Yesterday's plan and its checker both put Alder outside on dry days.
+
+<details>
+<summary>How to run it and what the crew can learn</summary>
+
+Start with Alder at 2 and Birch at 4. Give just the total and alarm after each request. Repeat with the starting charges exchanged to test the other case.
+
+In a local simulation the investigator chose Alder first. It predicted that READY would put Alder's starting charge at 2 and LOW would put it at 4. The first receipt read 8 and READY. The second read 10 and READY. The crew's instructions put only Birch outside in dry weather and kept all three inside in wet weather.
+
+Both starting arrangements give the same final receipt. The first receipt settles the assignment at no extra charge. This is **Dual Control**. The crew needs the weather condition attached to each action, an example of **Variable Binding**. The office can retrace the decision from that first receipt. The same evidence says nothing about who charged the displays before the shift.
+
+</details>
 
 ### Try a perfect fit
 
