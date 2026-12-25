@@ -75,6 +75,18 @@ For instance, combine Radical departure with the Ideal Final Result to ask how t
 
 For example, if a borrowed procedure hurts performance, remove just the transferred step and blind the comparison. Trace the first divergence to a changed unit, input order or constraint. Keep any useful principle that survives a fresh test.
 
+## Connect scattered evidence
+
+Use these cues when an investigation splits across people, instruments or rounds. Choose the ones that could change the next decision.
+
+- **Portfolio Management · Real Options.** Separate confidence in the best tested route from confidence that the search is complete. If every assignment rests on the same premise, vary the scale, representation or failure condition. Reopen a discarded route when the evidence against it no longer applies. Check that the intended test actually ran.
+- **Information Design · Epistemic Independence.** Share the goal, constraints and authorized evidence needed to work safely. A verified method may save rediscovery. If the interpretation could steer every search, invite an independent prediction first. Keep reviews blind. During research, a later exchange can test that prediction. Count a revision as a follow-up to the original work.
+- **Value of Information.** Compare the competing predictions. Who already holds a reading that could separate them? Match records by source, identity, units and conditions. Forward the smallest useful observation with its provenance or test it yourself. Prefer complementary evidence when another copy would settle nothing. Keep deliberate overlap where independent verification matters.
+- **Constraint Propagation.** Revisit incomplete records after the model changes. Hold observed fields fixed. Bound or enumerate the missing values allowed by the original contract. If none fit, the record can refute the claim. A feasible completion is a possibility, never a measured value. Check that the same completion satisfies all linked constraints.
+- **Consilience · Severe Testing.** Try to falsify each explanation with another source’s observations. Check for a shared origin before counting corroboration. Test a new consequence on unused evidence. When judging whether the exchange helped, compare against the strongest solo result and a simpler allocation at the same cost.
+
+A new connection can change the question even if the winning answer stays the same. If the remaining explanations require different actions, identify the smallest observation that could distinguish them. Stop when the decision is robust or the original allowance is spent.
+
 ## Discover a useful discipline
 
 When progress depends on expertise outside the current routes, the Elephant can assign a fresh Goldfish to investigate a relevant broad field. If the field itself is uncertain, use the Borrow lens for open cross-disciplinary discovery and avoid seeding the assignment with the Elephant's preferred explanation.

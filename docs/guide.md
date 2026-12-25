@@ -10,7 +10,7 @@ The Elephant leads the investigation. It keeps the original outcome, the best av
 - **Recurrent Loop · Countermodel Construction and Severe Testing.** Can the Elephant [keep every check intact and reverse the conclusion](#try-a-countermodel)? If so, what would expose the error? Sometimes [routine work](#try-a-routine-operation) can supply the missing evidence.
 - **Coda · Decision Robustness.** Which actions hold up across the remaining possibilities? Check the instructions the recipient will actually follow and the evidence for each consequential claim.
 
-The default is three Goldfish per round for at most three rounds. The Elephant can use fewer or stop early.
+The default is three Goldfish per round for at most three rounds. The Elephant can use fewer or stop early. When findings are scattered, the Elephant can [connect the evidence](#connect-the-evidence) and use a partial record to test a claim before ordering another experiment.
 
 The Elephant [chooses a measure](../skills/elephant-goldfish/references/measurement.md) for the question. For instance, if a team wants clearer instructions, the Elephant can check whether new readers complete the task unaided. When the outcome is hard to measure, the first experiment tests the measure itself. If the necessary observations are missing, the Elephant explains what remains unknown and how to find out.
 
@@ -78,6 +78,23 @@ codex plugin add pengpengskills@pengpengskills
 Select `$pengpengskills:elephant-goldfish` in Codex when using the plugin-installed version.
 
 ## Worked examples
+
+### Connect the evidence
+
+> $elephant-goldfish Work solo. Can our fictional print shop quote tomorrow’s order of five booklets? The same rate applies today and tomorrow. Plan A charges 5 plus 2 per booklet. Plan B charges 2 plus 3 per booklet. These are the only plans, with no other charges. Each order is for one to six whole booklets. Today the bindery logged three booklets for R8 and two for D5. Today the till logged 11 for R8 and 9 for N7. Yesterday the bindery logged four booklets for N7. Check what the records establish.
+
+<details>
+<summary>Check the quote</summary>
+
+Both plans charge 11 for three booklets. R8 alone cannot settle the price. Yesterday’s N7 belongs to another day. D5 has a different order number.
+
+Today’s N7 still matters. Plan A can charge 9 for two booklets. Plan B can charge 5, 8, 11, 14, 17 or 20. No permitted quantity yields 9. The two-plan contract leaves A, so the shop can quote **15** for five booklets. The number two follows from the contract and the total. The bindery never reported it for today’s N7.
+
+Try replacing 9 with 11. Both plans now fit both totals. Tomorrow’s order would cost 15 or 17. A matched order with a quantity other than three would distinguish the rates.
+
+In a team investigation, a scout comparing rates needs the total, the unit and the applicable limits. Send those observations together. If the team is already committed to one plan, let another scout make an independent prediction before sharing that interpretation. [Choose what to share](../skills/elephant-goldfish/references/exploration.md#connect-scattered-evidence) according to the unresolved question.
+
+</details>
 
 ### Recheck a rejection
 

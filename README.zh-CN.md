@@ -8,7 +8,7 @@
 
 [安装到 Codex](#安装到-codex) · [试一试](#试一试) · [工作原理（英文）](docs/guide.md#how-it-works) · [代理入口 · `$elephant-goldfish`](skills/elephant-goldfish/SKILL.md)
 
-**v0.12.0 新增** · 三份电子票都没通过验收，其中一份其实是对的。[试试电子票案例（英文）](docs/guide.md#recheck-a-rejection)，看大象如何撤回一次误判，同时拦住重音符号缺失和票号变更。
+**v0.13.0 新增** · 一张小票只有总价，没有数量。还能给下一单报价吗？[试试印刷店案例（英文）](docs/guide.md#connect-the-evidence)，看大象如何串联分散的记录，用不完整的证据排除错误解释。
 
 ## 工具快了，学生的作品就更容易合格吗？
 
@@ -28,15 +28,15 @@
 
 ## 安装到 Codex
 
-把下面这行贴到 Codex 对话里，单独安装 v0.12.0 版的大象与金鱼。
+把下面这行贴到 Codex 对话里，单独安装 v0.13.0 版的大象与金鱼。
 
 ```text
-$skill-installer https://github.com/pengpengkuku/Pengpengskills/tree/v0.12.0/skills/elephant-goldfish
+$skill-installer https://github.com/pengpengkuku/Pengpengskills/tree/v0.13.0/skills/elephant-goldfish
 ```
 
 下一条消息输入 `$elephant-goldfish`。如果技能列表里没出现，重启 Codex。
 
-也可以[下载发布版](https://github.com/pengpengkuku/Pengpengskills/releases/tag/v0.12.0)，将整个 `skills/elephant-goldfish` 文件夹复制到 `~/.agents/skills/`。已有同名技能时，先比较两个版本。也支持[通过插件安装整个技能集（英文）](docs/guide.md#install-the-collection-in-codex)。任选一种安装方式即可。
+也可以[下载发布版](https://github.com/pengpengkuku/Pengpengskills/releases/tag/v0.13.0)，将整个 `skills/elephant-goldfish` 文件夹复制到 `~/.agents/skills/`。已有同名技能时，先比较两个版本。也支持[通过插件安装整个技能集（英文）](docs/guide.md#install-the-collection-in-codex)。任选一种安装方式即可。
 
 ## 试一试
 
