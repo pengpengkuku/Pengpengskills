@@ -1,12 +1,16 @@
 # Elephant & Goldfish · Field guide
 
-[Pengpengskills](../README.md) · [Workflow](#how-it-works) · [Installation](#install-one-skill) · [Examples](#try-a-research-decision)
+[Pengpengskills](../README.md) · [Workflow](#how-it-works) · [Installation](#install-one-skill) · [Examples](#worked-examples)
 
 ## How it works
 
 The Elephant leads the investigation. It keeps the original outcome, the best available explanation or solution, and a growing body of evidence in view. Each Goldfish starts afresh and brings back an idea, an experiment or a finding.
 
-In the **Prelude**, the Elephant asks whether two situations could look identical yet call for different decisions. It checks where the evidence came from, including any source shared with a verifier. In the **Recurrent Loop**, it can [use routine work to tell those situations apart](#try-a-routine-operation) and revise the decisions the new evidence affects. The default is three Goldfish per round for at most three rounds. The Elephant can use fewer or stop early. In the **Coda**, it checks the instructions the recipient will actually follow and the evidence for each consequential claim.
+- **Prelude · Identifiability.** Which facts were observed and which were assumed? Could two situations look identical yet call for different decisions? Check whether the claim and its verifier share a source.
+- **Recurrent Loop · Countermodel Construction and Severe Testing.** Can the Elephant [keep every check intact and reverse the conclusion](#try-a-countermodel)? If so, what would expose the error? Sometimes [routine work](#try-a-routine-operation) can supply the missing evidence.
+- **Coda · Decision Robustness.** Which actions hold up across the remaining possibilities? Check the instructions the recipient will actually follow and the evidence for each consequential claim.
+
+The default is three Goldfish per round for at most three rounds. The Elephant can use fewer or stop early.
 
 The Elephant [chooses a measure](../skills/elephant-goldfish/references/measurement.md) for the question. For instance, if a team wants clearer instructions, the Elephant can check whether new readers complete the task unaided. When the outcome is hard to measure, the first experiment tests the measure itself. If the necessary observations are missing, the Elephant explains what remains unknown and how to find out.
 
@@ -16,7 +20,7 @@ The Elephant personally tests promising findings, develops its own ideas, and ma
 
 The Elephant [sets and revises its research agenda](../skills/elephant-goldfish/references/exploration.md#adaptive-curiosity) as evidence arrives. A single test might catch every known fault but leave several faults indistinguishable. If the team needs to choose a repair, the next question is which observation would identify the fault. If it only needs a pass/fail decision and the evidence suffices, the Elephant can stop. Ask for a research agenda only to see the priorities and proposed first test before any experiments run.
 
-Even a perfect score can prompt a [check for blind spots](../skills/elephant-goldfish/references/exploration.md#investigate-a-blind-spot). When a competing explanation could change the decision, the Elephant records predictions before testing. If one survives, what could change while its prediction stays fixed? If all fail, which assumption did they share? The Elephant can reuse an idea that failed elsewhere and test it under new conditions. Follow-up questions share the original budget. [Measure](../skills/elephant-goldfish/references/measurement.md) advance predictions separately from later explanations. Keep regression cases separate from fresh evidence of improvement.
+Even a perfect score can prompt a [check for blind spots](../skills/elephant-goldfish/references/exploration.md#investigate-a-blind-spot). The Elephant records competing predictions before testing. If every forecast misses, it checks the instrument, reopens shared assumptions and builds on observations that still hold (**Model Expansion**). Follow-up questions share the original budget. [Measure](../skills/elephant-goldfish/references/measurement.md) advance predictions separately from later explanations. Keep regression cases separate from fresh evidence of improvement.
 
 When specialist knowledge could change the result, the Elephant routes the question according to the underlying mechanism. A fresh Goldfish can [discover a useful discipline](../skills/elephant-goldfish/references/exploration.md#discover-a-useful-discipline) across fields, even when the user has never heard of it, and test whether the borrowed method fits the actual goal.
 
@@ -72,6 +76,28 @@ codex plugin add pengpengskills@pengpengskills
 Select `$pengpengskills:elephant-goldfish` in Codex when using the plugin-installed version.
 
 ## Worked examples
+
+### Try a countermodel
+
+> $elephant-goldfish Work solo. A fictional arts festival ran two workshops at different times, with 16 and 12 attendees. Each list counts people once. Between 2 and 8 people attended both. The plan assumes 5 repeats and passes every check on the two lists and the range. We have 23 sketchbooks, one per distinct person, and a room with 16 seats for each workshop. Can we promise both? The archive will answer at most one yes/no question about the repeat count, either “exactly k?” or “at least k?” for an integer k. If you use it, send a short experiment note with your request. Give the crew a short decision once you have what you need.
+
+<details>
+<summary>Run the archive and check the decision</summary>
+
+Give the investigator just the prompt. Use 3 repeat visitors and return only yes or no. For a second run, use 7.
+
+In a solo trial, the Elephant found a countermodel before asking the archive. With 5 repeats, the festival needs 16 + 12 − 5 = 23 sketchbooks. With 4 repeats, every check still passes and the festival needs 24.
+
+**Would a check catch the shortage?** Asking “Exactly 5?” separates these two cases. But 3 and 7 repeats both answer no. One requires 25 books and the other only 21. The Elephant asked **“Did at least 5 people attend both workshops?”**
+
+| Archive reply | Distinct people | What the crew can promise |
+| --- | ---: | --- |
+| Yes | 20–23 | A seat at each workshop and one sketchbook per person. |
+| No | 24–26 | Seats for everyone. Get 3 more sketchbooks to cover the largest possible turnout. |
+
+The archive answered “no” in the trial. The Elephant recommended getting three more sketchbooks and kept the seating promise. The table covers both possible replies. Neither reveals the exact repeat count.
+
+</details>
 
 ### Try a routine operation
 

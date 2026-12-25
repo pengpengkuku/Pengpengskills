@@ -8,7 +8,7 @@
 
 [安装到 Codex](#安装到-codex) · [试一试](#试一试) · [工作原理（英文）](docs/guide.md#how-it-works) · [代理入口 · `$elephant-goldfish`](skills/elephant-goldfish/SKILL.md)
 
-**v0.10.0 新增** · 两种情况的最终总电量相同，哪盏展示灯能搬到室外？[试试展会案例（英文）](docs/guide.md#try-a-routine-operation)，看看大象如何利用例行充电找出答案，再核对现场人员收到的指令。
+**v0.11.0 新增** · 计划通过了所有检查，素描本还会不够吗？[试试艺术节案例（英文）](docs/guide.md#try-a-countermodel)，看看大象如何构造一个同样能通过检查的反例，再用一个是非题判断是否需要补货。
 
 ## 工具快了，学生的作品就更容易合格吗？
 
@@ -28,15 +28,15 @@
 
 ## 安装到 Codex
 
-把下面这行贴到 Codex 对话里，单独安装 v0.10.0 版的大象与金鱼。
+把下面这行贴到 Codex 对话里，单独安装 v0.11.0 版的大象与金鱼。
 
 ```text
-$skill-installer https://github.com/pengpengkuku/Pengpengskills/tree/v0.10.0/skills/elephant-goldfish
+$skill-installer https://github.com/pengpengkuku/Pengpengskills/tree/v0.11.0/skills/elephant-goldfish
 ```
 
 下一条消息输入 `$elephant-goldfish`。如果技能列表里没出现，重启 Codex。
 
-也可以[下载发布版](https://github.com/pengpengkuku/Pengpengskills/releases/tag/v0.10.0)，将整个 `skills/elephant-goldfish` 文件夹复制到 `~/.agents/skills/`。已有同名技能时，先比较两个版本。也支持[通过插件安装整个技能集（英文）](docs/guide.md#install-the-collection-in-codex)。任选一种安装方式即可。
+也可以[下载发布版](https://github.com/pengpengkuku/Pengpengskills/releases/tag/v0.11.0)，将整个 `skills/elephant-goldfish` 文件夹复制到 `~/.agents/skills/`。已有同名技能时，先比较两个版本。也支持[通过插件安装整个技能集（英文）](docs/guide.md#install-the-collection-in-codex)。任选一种安装方式即可。
 
 ## 试一试
 

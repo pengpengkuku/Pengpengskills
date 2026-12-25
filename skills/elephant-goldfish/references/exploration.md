@@ -15,7 +15,7 @@ Pick, combine or invent a challenge that fits the obstacle. The Elephant can run
 | Evidence | A useful challenge |
 | --- | --- |
 | Easy successes leave the real limit open | Seek a bound or tighten one resource in a reversible trial. Check what breaks first. |
-| Plausible routes converge on the same answer | Try to falsify it or construct a competitor from different assumptions. |
+| Every route passes the same checks | Try [Countermodel Construction](#investigate-a-blind-spot). What could still be wrong if every check is right? |
 | A surprising success or failure repeats | Isolate the smallest contrast. Predict a consequence outside the cases that suggested it. |
 | Gains depend on familiar examples | Transfer the idea to an independent setting while preserving the relevant constraints. |
 | Further tuning yields little | Remove an assumed step or rebuild from the underlying need. |
@@ -57,9 +57,9 @@ Choose a card for direction and a method for the question at hand. Borrow, combi
 
 | Perspective | Possible cues |
 | --- | --- |
-| Researcher | Literature review, abduction, competing hypotheses, Bayesian updating, value of information |
-| Mathematician | Formalization, symmetry, invariants, bounds, optimization, limiting cases |
-| Physicist | Thought experiments, dimensional analysis, controlled variation, falsification |
+| Researcher | Literature review, abduction, competing hypotheses, Bayesian updating, value of information, Severe Testing |
+| Mathematician | Formalization, symmetry, invariants, bounds, optimization, limiting cases, Countermodel Construction |
+| Physicist | Thought experiments, dimensional analysis, controlled variation, falsification, intervention and reversal |
 | Across perspectives | First principles, TRIZ (Ideal Final Result, contradiction analysis), Theory of Constraints, morphological analysis, analogical and counterfactual reasoning |
 
 For instance, combine Radical departure with the Ideal Final Result to ask how the entire operation might disappear, then derive a lower bound on the work that would still be necessary. Share a short cue with a creative or specialist scout if helpful. Preserve blind and Shift Left prompts. Revisit the choice after the findings arrive.
@@ -80,12 +80,13 @@ The useful result may be an established technique from an unexpected discipline,
 
 Start with the decision a discovery would change. Even with no anomaly, set the explanation aside and keep the observations. What did the evidence never vary independently? Choose, combine or invent a method. The Elephant can use it directly or offer a creative Goldfish a cue and ask for a prediction with a way to disprove it. Keep blind readings neutral.
 
-- **Perfect fit · observational equivalence.** Find two cases the baseline treats alike. Break a correlation, change scale or reverse the order. What mechanism fits every observation yet predicts a difference here? State the contrast before measuring.
-- **Several explanations fit · Optimal Experimental Design.** Seek information about the decision. If existing samples never separate the alternatives, design an input where they predict different actions. Look for the cheapest reliable contrast within scope. Allow every prediction to fail. A correct forecast alone cannot establish its cause.
+- **Perfect fit · Countermodel Construction.** Exploit observational equivalence. Redistribute a fixed total, reverse an unseen order or replace a hidden mechanism. Keep the actual constraints. Replay the old checks and show exactly where the conclusion flips. One valid countermodel shows that the evidence leaves the claim open. It need not describe the real world.
+- **A test keeps passing · Severe Testing.** Name a consequential error. Would it usually escape this test? Try a known failure beside a valid control. For a proposed mechanism, predict a change that should induce failure and a reversal that should restore success. Check that the intervention took effect. Allow for noise when judging what a pass rules out.
+- **Several explanations fit · Optimal Experimental Design.** Predict the readings before measuring. Group the remaining possibilities by what the instrument actually reports. Can any group still require opposite actions? Try a different input, a finer reading or a question about the decision threshold. A single yes/no answer may suffice. Allow for outcomes outside both forecasts.
 - **Ordinary work can teach · Dual Control.** Can the order or timing of already authorized work expose a difference that disappears at the end? Capture the intermediate reading while preserving the required outcome and constraints. A useful experiment grants no extra permission.
 - **The next test depends on the result · Sequential Decision Making.** Compare follow-up costs as well as the first reading. A cheap test can leave an expensive branch. Use expected cost with defensible probabilities or compare worst cases when a guarantee matters. Reassess after each observation. Claim a minimum only with a bound or a comparison covering the feasible alternatives.
 - **One survivor · metamorphic testing.** Hold its predicted result fixed. Vary a neglected condition, preferably one that would change the predictions of discarded rivals. Check that the intervention worked. Another input with the same predictions from everyone may repeat the same blind spot.
-- **All predictions miss · abduction.** Check units, sampling and the measuring instrument against an independent reference. Reproduce the smallest failure beside a nearby success. Which shared assumption broke? Salvage a mechanism from a failed idea only where its conditions could hold. Derive a new prediction and test it on fresh evidence.
+- **All predictions miss · Model Expansion.** Check units, sampling and the measuring instrument against an independent reference. Reproduce the smallest failure beside a nearby success. Which shared assumption broke? Salvage a mechanism from a failed idea only where its conditions could hold. Derive a new prediction and test it on fresh evidence.
 - **No separating test in reach.** Distinguish an untried test, an inaccessible observation and proven agreement across the relevant domain. Act on what holds across the remaining possibilities. Report bounds or conditional actions elsewhere. If the mechanism matters, seek a different source or state the missing evidence.
 
 Ask what the finding invalidates. A wrong answer calls for a new candidate. A check that accepted it needs a counterexample and a valid control. A blind spot in how tests were chosen can become the next research question. Repeat only while the answer could change the original decision. The Elephant owns this recursion. Subquestions never restart the scout allowance.
@@ -114,6 +115,7 @@ The Elephant combined the prefix recurrence with binary search using the correct
 
 - [NIST on sequential experiments](https://itl.nist.gov/div898/handbook/pri/section1/pri14.htm) and the [Center for Open Science on preregistration](https://www.cos.io/initiatives/prereg) inform the use of successive tests and the distinction between predictions and later explanations.
 
+- The [model-theoretic account of logical consequence](https://plato.stanford.edu/entries/logical-consequence/) motivates looking for a case where the premises hold and the conclusion fails. [Deborah Mayo on severe testing](https://assets.cambridge.org/97811076/64647/frontmatter/9781107664647_frontmatter.pdf#page=10) motivates asking how readily a probe would detect a specific error. The cues here are qualitative unless the task supplies a basis for estimating detection probabilities.
 - [Oudeyer, Kaplan and Hafner on intrinsic motivation](https://infoscience.epfl.ch/entities/publication/35c38488-2f5f-47c8-b02d-6955cde0fa43) inspired the use of learning progress when choosing questions. [Snell et al. on test-time compute](https://arxiv.org/abs/2408.03314) motivated adapting the effort to the difficulty of the task.
 - [AlphaEvolve stochastic prompt sampler](https://github.com/google-deepmind/alphaevolve/blob/c42694909d50f92cb01c2d50916f022b1c7e74d1/src/components/prompting.py#L104-L158) inspired the five equally weighted creativity directions and independently selected emphasis.
 - [AlphaEvolve evolution database](https://github.com/google-deepmind/alphaevolve/blob/c42694909d50f92cb01c2d50916f022b1c7e74d1/src/components/evolution_database.py) and the [AlphaEvolve paper, sections 2.2 and 2.5](https://arxiv.org/html/2506.13131v1) inspired prompt variation and maintaining diverse useful candidates during improvement.
