@@ -10,16 +10,25 @@ Judge learning by what evidence changed. On comparable trials, look for smaller 
 
 ### Choose the pressure
 
-Pick, combine or invent a challenge that fits the obstacle. The Elephant can run it directly or give a creative Goldfish a short cue.
+The Elephant and creative Goldfish can independently choose, combine or invent methods. Share a cue without suggesting the answer. Let the evidence change the choice.
 
 | Evidence | A useful challenge |
 | --- | --- |
-| Easy successes leave the real limit open | Seek a bound or tighten one resource in a reversible trial. Check what breaks first. |
+| Easy successes leave the real limit open | **Bottleneck Analysis.** Derive a bound or vary one resource in a reversible trial. Does the limit move? |
+| The score improves but the user sees no benefit | **Construct Validity.** What could raise the score while leaving the intended outcome unchanged? Check that outcome directly. |
 | Every route passes the same checks | Try [Countermodel Construction](#investigate-a-blind-spot). What could still be wrong if every check is right? |
-| A surprising success or failure repeats | Isolate the smallest contrast. Predict a consequence outside the cases that suggested it. |
-| Gains depend on familiar examples | Transfer the idea to an independent setting while preserving the relevant constraints. |
-| Further tuning yields little | Remove an assumed step or rebuild from the underlying need. |
-| The question is currently too hard to test | Reduce it to a prerequisite or find a way to observe the missing signal. |
+| Different attempts fail in the same way | **Falsification.** Which shared premise could explain the pattern? Test a prediction that could refute it before trying another fix. |
+| An old success guides a new task | **Negative Transfer.** On the same fresh case and budget, could borrowing the method do worse than starting without it? Which changed condition would explain the loss? |
+| Several stories explain an outcome | **Process Tracing.** What trace should each proposed mechanism have left at the decisive step? Check records from that time and separate them from later explanations. |
+| A local improvement looks safe | **Change Impact Analysis.** Who outside the measured path depends on what changed? Find the assumption protecting them and test where it might break. |
+| A rule or component seems indispensable | **Blinded Ablation.** Vary only its presence on matched tasks. Hide which version produced each result from the evaluator and compare the outcomes that matter. |
+| Every proposal looks alike | **Morphological Analysis.** Vary independent dimensions of the problem. Which feasible combination has nobody tried? |
+| A surprising success or failure repeats | **Ablation and causal intervention.** Isolate the smallest contrast. Predict what removing and restoring a suspected cause would do in a fresh case. |
+| A check may reward a familiar procedure | **Behavioral Equivalence and Mutation Testing.** Can the check accept a different route to the same outcome and reject a harmful change that preserves appearances? |
+| A promising route fails a familiar check | **Differential Testing.** Where do the checker and the recipient first disagree? [Keep the counterexample](evidence-checks.md#challenge-a-verdict) and test the nearest harmful change. |
+| Gains depend on familiar examples | **External Validity.** Transfer the idea to an independent setting while preserving the relevant constraints. |
+| Further tuning yields little | **First Principles.** Which step could disappear if we rebuilt from the underlying need? |
+| The question is currently too hard to test | **Operationalization.** Reduce it to a prerequisite or find a way to observe the missing signal. |
 
 Test the new prediction within the original constraints. Label any relaxed constraint as a separate experiment. Keep the better verified baseline. Switch or stop if the only remaining work repeats an uninformative test, optimizes an irrelevant score or requires unavailable evidence. Follow-up questions share the remaining rounds and permissions. Keep the agenda within the task unless authorized to save it.
 
@@ -64,7 +73,7 @@ Choose a card for direction and a method for the question at hand. Borrow, combi
 
 For instance, combine Radical departure with the Ideal Final Result to ask how the entire operation might disappear, then derive a lower bound on the work that would still be necessary. Share a short cue with a creative or specialist scout if helpful. Preserve blind and Shift Left prompts. Revisit the choice after the findings arrive.
 
-When a prior result guides the search, check the correspondence. A method learned on one task may depend on a unit, input order or constraint that changed. Where it matters, compare it with a fresh start on the same new case. Keep a useful principle even when its original implementation fails.
+For example, if a borrowed procedure hurts performance, remove just the transferred step and blind the comparison. Trace the first divergence to a changed unit, input order or constraint. Keep any useful principle that survives a fresh test.
 
 ## Discover a useful discipline
 
@@ -113,6 +122,7 @@ The Elephant combined the prefix recurrence with binary search using the correct
 
 ## Public method sources
 
+- The prompts about shared premises and observable outcomes draw on Lauren Tan’s [pstack principles](https://github.com/cursor/plugins/tree/aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb/pstack/skills) (MIT). The prompts work independently of that plugin.
 - [NIST on sequential experiments](https://itl.nist.gov/div898/handbook/pri/section1/pri14.htm) and the [Center for Open Science on preregistration](https://www.cos.io/initiatives/prereg) inform the use of successive tests and the distinction between predictions and later explanations.
 
 - The [model-theoretic account of logical consequence](https://plato.stanford.edu/entries/logical-consequence/) motivates looking for a case where the premises hold and the conclusion fails. [Deborah Mayo on severe testing](https://assets.cambridge.org/97811076/64647/frontmatter/9781107664647_frontmatter.pdf#page=10) motivates asking how readily a probe would detect a specific error. The cues here are qualitative unless the task supplies a basis for estimating detection probabilities.

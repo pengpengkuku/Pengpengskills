@@ -8,7 +8,7 @@
 
 [Codex にインストール](#codex-にインストール) · [試してみる](#試してみる) · [仕組み（英語）](docs/guide.md#how-it-works) · [エージェント用の入口 · `$elephant-goldfish`](skills/elephant-goldfish/SKILL.md)
 
-**v0.11.0 の新機能** · 計画はすべてのチェックを通りました。それでもスケッチブックが足りなくなることはあるでしょうか。[芸術祭の例（英語）](docs/guide.md#try-a-countermodel)で、ゾウが反例を見つけ、はい・いいえで答えられる質問ひとつで追加購入の要否を判断する過程をご覧ください。
+**v0.12.0 の新機能** · 検査で不合格になった電子チケット3枚のうち、1枚は正しいものでした。[電子チケットの例（英語）](docs/guide.md#recheck-a-rejection)で、ゾウが誤判定を取り消しつつ、アクセント記号の欠落とチケット番号の変更を見抜く過程を確認できます。
 
 ## ツールが速くなると、授業の成果も上がる？
 
@@ -28,15 +28,15 @@
 
 ## Codex にインストール
 
-Codex のチャットに次の 1 行を貼り付けると、v0.11.0 の「ゾウと金魚」だけをインストールできます。
+Codex のチャットに次の 1 行を貼り付けると、v0.12.0 の「ゾウと金魚」だけをインストールできます。
 
 ```text
-$skill-installer https://github.com/pengpengkuku/Pengpengskills/tree/v0.11.0/skills/elephant-goldfish
+$skill-installer https://github.com/pengpengkuku/Pengpengskills/tree/v0.12.0/skills/elephant-goldfish
 ```
 
 次のメッセージで `$elephant-goldfish` と入力します。スキル一覧に表示されない場合は Codex を再起動してください。
 
-手動で導入する場合は[リリースをダウンロード](https://github.com/pengpengkuku/Pengpengskills/releases/tag/v0.11.0)し、`skills/elephant-goldfish` フォルダーごと `~/.agents/skills/` にコピーします。同名のフォルダーがあれば先に内容を比較してください。[プラグインとして一括で導入する方法（英語）](docs/guide.md#install-the-collection-in-codex)もあります。いずれかの方法を選んでください。
+手動で導入する場合は[リリースをダウンロード](https://github.com/pengpengkuku/Pengpengskills/releases/tag/v0.12.0)し、`skills/elephant-goldfish` フォルダーごと `~/.agents/skills/` にコピーします。同名のフォルダーがあれば先に内容を比較してください。[プラグインとして一括で導入する方法（英語）](docs/guide.md#install-the-collection-in-codex)もあります。いずれかの方法を選んでください。
 
 ## 試してみる
 

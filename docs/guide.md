@@ -20,6 +20,8 @@ The Elephant personally tests promising findings, develops its own ideas, and ma
 
 The Elephant [sets and revises its research agenda](../skills/elephant-goldfish/references/exploration.md#adaptive-curiosity) as evidence arrives. A single test might catch every known fault but leave several faults indistinguishable. If the team needs to choose a repair, the next question is which observation would identify the fault. If it only needs a pass/fail decision and the evidence suffices, the Elephant can stop. Ask for a research agenda only to see the priorities and proposed first test before any experiments run.
 
+A failed check deserves the same scrutiny. [Recheck a rejection](#recheck-a-rejection) by keeping the disputed input and following the recipient’s actual steps. Once the first disagreement is clear, the Elephant can [challenge the verdict](../skills/elephant-goldfish/references/evidence-checks.md#challenge-a-verdict) with a valid alternative and a nearby fault.
+
 Even a perfect score can prompt a [check for blind spots](../skills/elephant-goldfish/references/exploration.md#investigate-a-blind-spot). The Elephant records competing predictions before testing. If every forecast misses, it checks the instrument, reopens shared assumptions and builds on observations that still hold (**Model Expansion**). Follow-up questions share the original budget. [Measure](../skills/elephant-goldfish/references/measurement.md) advance predictions separately from later explanations. Keep regression cases separate from fresh evidence of improvement.
 
 When specialist knowledge could change the result, the Elephant routes the question according to the underlying mechanism. A fresh Goldfish can [discover a useful discipline](../skills/elephant-goldfish/references/exploration.md#discover-a-useful-discipline) across fields, even when the user has never heard of it, and test whether the borrowed method fits the actual goal.
@@ -37,7 +39,7 @@ flowchart TD
     scoutC --> reason
     reason --> verify["Elephant: verify against the same outcome"]
     own --> verify
-    verify --> challenge{"Could a consequential error still pass?"}
+    verify --> challenge{"Could this check miss an error or reject a valid result?"}
     challenge -->|Yes| probe["Create a revealing observation or establish the limit of the evidence"]
     probe --> select["Keep, combine, or replace the baseline"]
     challenge -->|No known gap| select
@@ -76,6 +78,27 @@ codex plugin add pengpengskills@pengpengskills
 Select `$pengpengskills:elephant-goldfish` in Codex when using the plugin-installed version.
 
 ## Worked examples
+
+### Recheck a rejection
+
+> $elephant-goldfish Work solo. Our fictional ticket office rejected three exports because each differed from the original JSON. The recipient compares names after Unicode NFC normalization. Accents and case matter. Ticket numbers must match as strings. The original name is Café with a single U+00E9 at the end. The ticket number is 007. A uses an e followed by U+0301 and keeps 007. B uses Cafe and keeps 007. C keeps the original name and uses 7. Which rejections should stand? Test the cases locally.
+
+<details>
+<summary>Check the verdicts</summary>
+
+Keep the three inputs unchanged. Compare the names as the recipient does and check the ticket number separately.
+
+| Export | Recipient sees | Verdict |
+| --- | --- | --- |
+| A | Café · 007 | Accept. Both spellings have the same NFC form. |
+| B | Cafe · 007 | Reject. The accent is missing. |
+| C | Café · 7 | Reject. The ticket number lost its leading zeros. |
+
+The original check rejected all three. In a local trial the Elephant reversed only A. Lowercase `café` also failed. Stripping accents or converting ticket numbers to integers would let real errors through.
+
+Try changing the requirement. If the recipient archives the exact original bytes, which verdict changes?
+
+</details>
 
 ### Try a countermodel
 

@@ -2,6 +2,15 @@
 
 These Goldfish address distinct gaps in the Elephant's evidence. The Elephant can send the relevant one during exploration, when examining a proposed improvement, or when judging its own conclusion. They can complement one another as new findings expose different uncertainties. Combine the evidence method with appropriate disciplinary expertise discovered through [exploration](exploration.md#discover-a-useful-discipline). Keep each assignment neutral, use authorized original material, and review the returned evidence independently. Distinguish performed checks from proposed checks and identify any unavailable evidence or execution capability.
 
+## Challenge a verdict
+
+Use these methods selectively when a check could reward a familiar implementation, hide a fault or reject a better route. The Elephant can run the comparison directly or give a Goldfish a method cue.
+
+- **Test Oracle Problem · Differential Testing.** What does the recipient actually get? Compare that observation with the checker on the same input. A disagreement locates a question. Resolve it against the original requirement, especially when both implementations share a premise.
+- **Behavioral Equivalence · Surviving Mutant.** Predict which differences should matter. Try a different valid route and a plausible fault that preserves the headline result. Show the fault actually changes a promised behavior on a permitted input. Use the complete acceptance procedure on both.
+- **Counterexample Preservation.** Keep the input that caused the disagreement. Change the faulty comparison, then replay the original and the closest case that must get the opposite verdict. If the requirement is ambiguous, state which interpretation changes the action.
+- **Metamorphic Testing · State Transition Testing.** Move the condition to another position or step where the same rule applies. Check what the user can do next. Keep discovered cases for regression and reserve fresh cases for claims of transfer.
+
 ## Test Oracle Goldfish · 判定依據金魚
 
 Send this Goldfish when a claim matters and its correctness criterion is missing, ambiguous, disputed, or based on an unverified proxy. A test oracle supplies a defensible criterion or mechanism for distinguishing a correct result from an incorrect one.
