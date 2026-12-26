@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "pengpengskills",
-  "version": "0.13.0",
-  "description": "Reusable Agent Skills for independent research, baseline improvement, and verifiable decisions.",
+  "version": "0.14.0",
+  "description": "Research skills for comparing explanations, connecting partial evidence and choosing what to test next.",
   "author": {
     "name": "pengpengkuku"
   },

@@ -68,7 +68,7 @@ The skill follows the [Agent Skills format](https://agentskills.io/specification
 
 ## Install the collection in Codex
 
-To use the whole collection instead of installing individual skills, run these commands from the repository root.
+Download the [v0.14.0 plugin ZIP](https://github.com/pengpengkuku/Pengpengskills/releases/download/v0.14.0/pengpengskills-0.14.0.zip) and extract it to a new folder. Keep the `.agents` directory alongside `plugin.json`. Codex can copy the entire marketplace source directory into its plugin cache. Keep unrelated files and private experiments out of that directory. Run these commands from the folder containing `plugin.json`.
 
 ```sh
 codex plugin marketplace add .
@@ -77,7 +77,32 @@ codex plugin add pengpengskills@pengpengskills
 
 Select `$pengpengskills:elephant-goldfish` in Codex when using the plugin-installed version.
 
+Maintainers can export just the committed runtime from a reviewed checkout. Check the tracked files in the skill first. Choose a new archive name and extract it to an empty folder before installation.
+
+```sh
+git archive --format=zip --output=pengpengskills.zip HEAD -- .agents/plugins/marketplace.json plugin.json LICENSE skills/elephant-goldfish
+```
+
 ## Worked examples
+
+### Try the offline report
+
+Both installation formats include an optional [research tool](../skills/elephant-goldfish/references/research.md). It uses Node.js (tested with Node 24) and no extra packages. Run these commands from the repository root or the extracted plugin folder. Choose a new filename for the report.
+
+```sh
+node skills/elephant-goldfish/scripts/research.mjs --demo --inspect today/N7
+node skills/elephant-goldfish/scripts/research.mjs --demo --html > print-shop.html
+```
+
+Open the HTML file and select **Without till**. The quote of 15 becomes uncertain. A single-copy price of 7 supports a quote of 15, and 5 supports 17. Choose **Other reading** and the report holds the decision. The report runs locally. It embeds the evidence it displays, so check it before sharing.
+
+With the individual skill installed, you can also ask the agent to run the demo.
+
+> $elephant-goldfish Work solo. Use your fictional print shop demo to show which source determines the quote and what to check if it disappears. Create an offline report I can explore.
+
+Use the tool for finite, deterministic cases. It can account for [setup costs](../skills/elephant-goldfish/references/research.md#what-the-inputs-mean) when a first check makes later ones cheaper. If outcomes are noisy, a candidate is missing or the measurements share a bias, the research question remains open. The core skill works without Node.js.
+
+When an experiment guides a revision, keep it as a regression case and [test the revision on fresh evidence](../skills/elephant-goldfish/references/measurement.md#validate-a-search). To run the regression tests from a source checkout, use `node --test "tests/elephant-goldfish/*.test.mjs"`.
 
 ### Connect the evidence
 

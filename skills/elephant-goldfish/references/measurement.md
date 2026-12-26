@@ -31,6 +31,18 @@ Before inspecting candidate results, fix the input population, exclusions, time 
 
 Keep enough evidence to reproduce the score. Show actual counts and denominators. An empty denominator or missing observation gives no rate. Report uncertainty and disagreements. Keep scores in their own units unless a defensible weighting follows from the decision. Never let an average hide a violated requirement. When the measure changes, [rescore both sides on the revised test](exploration.md#investigate-a-blind-spot) and preserve the original results.
 
+## Validate a search
+
+**Separate discovery from confirmation.** Before running a comparison, decide what effect would matter, whether the test can see it, and which observations are genuinely independent. Keep a short record of the competing predictions, test, outcome and next decision. A null result from a weak test leaves the question open.
+
+**Decision theory.** Optimize the loss the recipient incurs. Under linear underage and overage costs, start at quantile `under / (under + over)` of the relevant conditional distribution. Treat the choice of data and estimator as hypotheses. For discrete actions compare adjoining feasible decisions too. A common rounding rule can make many different searches miss the same alternative. Look for a small structural challenger that removes an assumption, such as recent evidence versus a long seasonal history or a change in level.
+
+**Prequential evaluation.** For sequential decisions, predict before observing each outcome. Compare on identical cases using only information available at each cutoff. Use multiple rolling origins during development, then freeze a policy before opening the final block. Check whether a few correlated cases, one period or a plausible cost change reverse the choice. Keep the operational decision separate from any claim about an unobserved intervention.
+
+**Selection-aware inference.** Record the search, including failures and choices made after seeing results. Use feedback to propose a targeted revision. Compare it with the incumbent on reserved evidence, checking previous strengths as well as the intended gain. Once a result guides an edit, retire that result from confirmation. Preserve it as a regression test. A negative transfer is a finding.
+
 ## Method sources
+
+The guidance above draws on [Scientific Autoresearch](https://github.com/JialeWW/scientific-autoresearch/tree/3dde0089cb343dd5b583d09dd8209360043455c6/scientific-autoresearch) for sensitivity and selection, [K-Dense](https://github.com/K-Dense-AI/scientific-agent-skills/tree/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/hypothesis-generation) for rival predictions, [GEPA](https://arxiv.org/abs/2507.19457) for complementary candidates and [SkillOpt](https://arxiv.org/abs/2605.23904) for validating edits. See [Gneiting](https://arxiv.org/abs/0912.0902) on matching forecasts to losses and [Hyndman and Athanasopoulos](https://otexts.com/fpp3/tscv.html) on rolling origins. No external software is required.
 
 The examples adapt ideas from [CheckList behavioral testing](https://aclanthology.org/2020.acl-main.442/), [PIT mutation testing](https://pitest.org/quickstart/basic_concepts/) and [research on benchmark saturation](https://aclanthology.org/2021.acl-long.92/).

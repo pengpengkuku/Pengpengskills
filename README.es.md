@@ -8,7 +8,7 @@ Elephant & Goldfish es una habilidad de investigación para Codex. Úsala cuando
 
 [Instalar en Codex](#instalar-en-codex) · [Probar el ejemplo](#probar-el-ejemplo) · [Cómo funciona (en inglés)](docs/guide.md#how-it-works) · [Entrada del agente · `$elephant-goldfish`](skills/elephant-goldfish/SKILL.md)
 
-**Novedad en v0.13.0** · Un recibo indica el total, pero falta la cantidad. ¿Puedes dar un presupuesto para el próximo pedido? [Prueba el ejemplo de la imprenta (en inglés)](docs/guide.md#connect-the-evidence) y verás cómo el Elefante cruza registros y descarta una hipótesis con datos parciales.
+**Novedad en v0.14.0** · [Prueba el informe interactivo sin conexión (guía en inglés)](docs/guide.md#try-the-offline-report). Una imprenta presupuesta 15 por cinco folletos. Si quitas los registros de caja, el precio también podría ser 17. ¿Qué comprobación de dos minutos resolvería la duda? [Consulta los datos del ejemplo (en inglés)](docs/guide.md#connect-the-evidence).
 
 ## La herramienta es más rápida. ¿Mejoran los resultados?
 
@@ -28,15 +28,15 @@ El elefante recomendó aplazar el cambio general. Propuso asignar las paletas al
 
 ## Instalar en Codex
 
-Pega esta línea en un chat de Codex para instalar solo Elephant & Goldfish de la versión v0.13.0.
+Pega esta línea en un chat de Codex para instalar solo Elephant & Goldfish de la versión v0.14.0.
 
 ```text
-$skill-installer https://github.com/pengpengkuku/Pengpengskills/tree/v0.13.0/skills/elephant-goldfish
+$skill-installer https://github.com/pengpengkuku/Pengpengskills/tree/v0.14.0/skills/elephant-goldfish
 ```
 
 Escribe `$elephant-goldfish` en el siguiente mensaje. Si la habilidad no aparece en el selector, reinicia Codex.
 
-Para instalarla a mano, [descarga la versión](https://github.com/pengpengkuku/Pengpengskills/releases/tag/v0.13.0) y copia la carpeta `skills/elephant-goldfish` completa en `~/.agents/skills/`. Si ya existe, compara las dos copias antes de sustituirla. También puedes [instalar la colección como complemento (en inglés)](docs/guide.md#install-the-collection-in-codex). Elige un solo método.
+Para instalarla a mano, [descarga la versión](https://github.com/pengpengkuku/Pengpengskills/releases/tag/v0.14.0) y copia la carpeta `skills/elephant-goldfish` completa en `~/.agents/skills/`. Si ya existe, compara las dos copias antes de sustituirla. También puedes [instalar la colección como complemento (en inglés)](docs/guide.md#install-the-collection-in-codex). Elige un solo método.
 
 ## Probar el ejemplo
 

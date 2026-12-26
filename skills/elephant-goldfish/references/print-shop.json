@@ -1,0 +1,71 @@
+{
+  "question": "What can the print shop quote for five booklets?",
+  "assumptions": [
+    "The same rate applies to every order today and tomorrow. Each order has one to six whole booklets.",
+    "Rate A charges 5 plus 2 per booklet. Rate B charges 2 plus 3 per booklet. No other rates or fees apply."
+  ],
+  "unit": "minutes",
+  "records": [
+    {
+      "source": "bindery",
+      "key": "today/R8",
+      "values": {"booklets": 3}
+    },
+    {
+      "source": "bindery",
+      "key": "today/D5",
+      "values": {"booklets": 2}
+    },
+    {
+      "source": "till",
+      "key": "today/R8",
+      "values": {"price": 11}
+    },
+    {
+      "source": "till",
+      "key": "today/N7",
+      "values": {"price": 9}
+    }
+  ],
+  "models": [
+    {
+      "id": "A",
+      "action": 15,
+      "rows": [
+        {"booklets": 1, "price": 7},
+        {"booklets": 2, "price": 9},
+        {"booklets": 3, "price": 11},
+        {"booklets": 4, "price": 13},
+        {"booklets": 5, "price": 15},
+        {"booklets": 6, "price": 17}
+      ],
+      "predicts": {
+        "one copy": 7,
+        "three copies": 11,
+        "five copies": 15
+      }
+    },
+    {
+      "id": "B",
+      "action": 17,
+      "rows": [
+        {"booklets": 1, "price": 5},
+        {"booklets": 2, "price": 8},
+        {"booklets": 3, "price": 11},
+        {"booklets": 4, "price": 14},
+        {"booklets": 5, "price": 17},
+        {"booklets": 6, "price": 20}
+      ],
+      "predicts": {
+        "one copy": 5,
+        "three copies": 11,
+        "five copies": 17
+      }
+    }
+  ],
+  "tests": [
+    {"id": "one copy", "cost": 2},
+    {"id": "three copies", "cost": 1},
+    {"id": "five copies", "cost": 4}
+  ]
+}
